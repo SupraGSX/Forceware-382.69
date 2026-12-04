@@ -1,0 +1,61 @@
+name: Publish tested build
+on:
+  workflow_dispatch:
+    inputs:
+      build_run:
+        description: Successful XP installer build run ID
+        required: true
+        type: string
+      tag:
+        description: Release tag matching a file in releases/
+        required: true
+        type: string
+      channel:
+        description: Release type
+        type: choice
+        options:
+          - prerelease
+          - stable
+      approval:
+        description: Leave empty for preview, or paste the reviewed preview confirmation to publish
+        type: string
+
+permissions: {}
+concurrency:
+  group: tested-release-${{ inputs.tag }}
+  cancel-in-progress: false
+env:
+  BUILD_RUN: ${{ inputs.build_run }}
+  RELEASE_TAG: ${{ inputs.tag }}
+  RELEASE_CHANNEL: ${{ inputs.channel }}
+  PREVIEW_CONFIRMATION: ${{ inputs.approval }}
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python3 ci/publish_tested.py preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+  publish:
+    needs: preview
+    if: github.ref == 'refs/heads/main' && inputs.approval != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python3 ci/publish_tested.py publish
+        env:
+          GH_TOKEN: ${{ github.token }}

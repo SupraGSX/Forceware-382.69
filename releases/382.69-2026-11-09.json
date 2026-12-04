@@ -1,0 +1,14 @@
+{
+  "title": "Forceware 382.69 (11-9-2026)",
+  "installer": "Forceware 382.69 (11-9-2026).exe",
+  "asset": "Forceware.382.69.11-9-2026.exe",
+  "sha256": "bb7ff231910851827143a7a090d0e4aca5715a2ce0f26294c8d1004ea40a00f9",
+  "changelog": [
+    "- Fixed black-and-white bars and display corruption on DDR4 GT 1030 cards.",
+    "- Improved GP107/GP108 power management, fan-controller handling and cleanup after failed initialization.",
+    "- Improved EDID parsing and monitor-timing detection across the shared display path.",
+    "- Enabled GP107 DisplayPort HBR3 selection.",
+    "",
+    "When upgrading, select **Custom (Advanced) \u2192 Perform a clean installation**, then restart."
+  ]
+}

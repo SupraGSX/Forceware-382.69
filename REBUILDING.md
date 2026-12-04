@@ -53,6 +53,15 @@ python3 verify_november9_sources.py \
 
 This compiles the 15 added blocks retained since November 1 and checks their exact final bytes. The [block manifest](sources/november9/blocks.json) records source files, link addresses and compiler flags. Earlier recipes retain the sources for their own changes. The current stock manifest defines the final hooks, including the four-byte GP107 link-policy change, metadata and retained older code. Compiled-byte identity establishes reconstruction, not hardware compatibility.
 
+## Publish a tested installer
+
+1. Download the artifact from a successful **Rebuild XP 32-bit installer** run on `main`. Test that EXE on XP and record its SHA-256 and the numeric build run ID. Build artifacts are retained for seven days.
+2. Add `releases/<tag>.json` to `main` for the intended release. The [November 9 record](releases/382.69-2026-11-09.json) shows the installer filename inside the artifact, public asset name, tested SHA-256, release title and changelog lines. Use a new tag for each release.
+3. Open **Actions → Publish tested build → Run workflow** on `main`. Enter the build run ID and release tag, select **stable** or **prerelease**, and leave **approval** empty. Review the run summary for the source commit, tag, channel, changelog and installer hash.
+4. To publish, dispatch the same workflow again with the same inputs and paste the confirmation from the preview. The action downloads and checks the tested artifact again, verifies the uploaded EXE in a draft, and tags the build's source commit. A stable release becomes latest. A prerelease leaves the current stable release in place.
+
+The publisher preserves existing public releases. A retry can resume its own matching draft. If GitHub reports a partial or conflicting draft asset, inspect the draft and resolve that asset before retrying. If the build artifact has expired, run a fresh build and verify the resulting EXE against the tested hash before selecting that run.
+
 ## Runtime and display changes
 
 The November 9 additions cover:
