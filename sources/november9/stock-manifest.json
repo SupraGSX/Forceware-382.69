@@ -4,9 +4,6 @@
   "release_title": "Forceware 382.69 (11-9-2026)",
   "inputs": {
     "stock": "eaaef0650b6c6a99a2ed70d5e15aaf5221570ae596ca51784ff5e6fc7e5482f1",
-    "geforce": "467bdc2e47f4f36330ed011520b9ac79e3051c20728a60e5a2ecebda0228152f",
-    "gp102": "1de048708f30399a5f33f15b4ac3e3609db0c626b71a5596d2528c3585cb0d09",
-    "gp107": "583a7c051bbe933a558ec1c000a0077e0be0cdf03717e366d371e9b3b2006358",
     "gp108": "927f556d98494769b5a09e48edd3491a38fff52aab9b7c1f87ed9b8121c9d96b",
     "pascal391": "29d87a800925ff50a1b14c3007ab6913c375faf795185a3da5ade139b685c6db",
     "quadro": "84fcd8f31466956f40f1aebc833ef4b23c30b0077e61a842257b4076e4482633"
@@ -388,19 +385,19 @@
           "target_offset": 9598304
         },
         {
-          "donor": "gp102",
-          "label": "gp102 resource 0x5cc51c",
-          "descriptor_va": 6079772,
+          "descriptor_va": 14359820,
           "size": 24,
           "sha256": "8dfd044c4ebd59782df05899d29447161e388adfa935e1d1bfe5b516b14d23ae",
+          "label": "resource 0xdb1d0c",
+          "donor": "pascal391",
           "target_offset": 9612856
         },
         {
-          "donor": "gp102",
-          "label": "gp102 resource 0x5cc51c",
-          "descriptor_va": 6079772,
+          "descriptor_va": 14359820,
           "size": 24,
           "sha256": "8dfd044c4ebd59782df05899d29447161e388adfa935e1d1bfe5b516b14d23ae",
+          "label": "resource 0xdb1d0c",
+          "donor": "pascal391",
           "target_offset": 9612880
         },
         {
@@ -550,52 +547,53 @@
           "compressed_size": 6
         },
         {
-          "donor": "geforce",
-          "label": "geforce resource 0x6c6660",
+          "donor": "gp108",
+          "label": "resource 0x6867b8",
+          "source_va": 6842296,
           "size": 3328,
           "sha256": "6b977b60ebfe5023b6f29a90f6faf28b69f69f15e76fae3bc4d2f061cb59520a",
-          "target_offset": 13384704,
-          "source_va": 7104096
+          "target_offset": 13384704
         },
         {
-          "donor": "geforce",
-          "label": "geforce resource 0x6c7360",
+          "donor": "gp108",
+          "label": "resource 0x6874b8",
+          "source_va": 6845624,
           "size": 40,
           "sha256": "2f0b999d2f8909d2de752c8b1f20fa096083bbefe5b9338a9d58881e832af3e2",
-          "target_offset": 13388032,
-          "source_va": 7107424
+          "target_offset": 13388032
         },
         {
-          "donor": "geforce",
-          "label": "geforce resource 0x6c7398",
+          "donor": "gp108",
+          "label": "resource 0x6874f0",
+          "source_va": 6845680,
           "size": 16,
           "sha256": "faad99a3189b507ddc723d3b145c9bcb3f3b59f32e9755c43ba79fe555d44cf6",
-          "target_offset": 13388096,
-          "source_va": 7107480
+          "target_offset": 13388096
         },
         {
-          "donor": "geforce",
-          "label": "geforce resource 0x6c7388",
+          "donor": "gp108",
+          "label": "resource 0x6874e0",
+          "source_va": 6845664,
           "size": 16,
           "sha256": "5385f521bbec5e782544a9db5756b297e8a40223550f9da7548d8b28c299e866",
-          "target_offset": 13388128,
-          "source_va": 7107464
+          "target_offset": 13388128
         },
         {
-          "donor": "geforce",
-          "label": "geforce resource 0x6c73a8",
+          "donor": "pascal391",
+          "label": "resource 0x1dceb",
+          "source_va": 122091,
           "size": 4,
           "sha256": "99c95ab148a9e412ad6b684d5e433b0b77a701b8761028277013abb692817e8d",
-          "target_offset": 13388160,
-          "source_va": 7107496
+          "target_offset": 13388160
         },
         {
-          "donor": "geforce",
-          "label": "geforce resource 0x715e30",
+          "descriptor_va": 10630136,
           "size": 4,
+          "compressed_size": 6,
           "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
-          "target_offset": 13388192,
-          "source_va": 7429680
+          "label": "resource 0xa233f8",
+          "donor": "pascal391",
+          "target_offset": 13388192
         },
         {
           "donor": "quadro",
@@ -633,13 +631,13 @@
           "compressed_size": 33029
         },
         {
-          "donor": "gp107",
-          "label": "gp107 resource 0xd88f98",
+          "descriptor_va": 14355832,
           "size": 512,
-          "target_offset": 14002080,
-          "descriptor_va": 14192536,
           "compressed_size": 191,
-          "sha256": "7f78dd896c0efef9eac0c2db7e7f9f10682394b5a16478a306ab7188aeea9e39"
+          "sha256": "7f78dd896c0efef9eac0c2db7e7f9f10682394b5a16478a306ab7188aeea9e39",
+          "label": "resource 0xdb0d78",
+          "donor": "pascal391",
+          "target_offset": 14002080
         },
         {
           "donor": "pascal391",
@@ -774,20 +772,20 @@
           "target_offset": 14632560
         },
         {
-          "donor": "gp107",
-          "label": "gp107 resource 0xcf730c",
-          "descriptor_va": 13595404,
+          "descriptor_va": 13762468,
           "size": 512,
           "compressed_size": 192,
           "sha256": "a350776acb6d80ac30594f962aa6e02f9ae8080960773914648aeae7aadc504c",
+          "label": "resource 0xd1ffa4",
+          "donor": "pascal391",
           "target_offset": 14632768
         },
         {
-          "donor": "gp107",
-          "label": "gp107 resource 0xcf8260",
-          "descriptor_va": 13599328,
+          "descriptor_va": 13766392,
           "size": 24,
           "sha256": "b84cbd2a302f66b68073378c9a9989ef22b4e0e6771263c2b5478d1072b9a011",
+          "label": "resource 0xd20ef8",
+          "donor": "pascal391",
           "target_offset": 14633296
         },
         {
@@ -807,20 +805,20 @@
           "target_offset": 14633552
         },
         {
-          "donor": "gp107",
-          "label": "gp107 resource 0xd88f98",
-          "descriptor_va": 14192536,
+          "descriptor_va": 14355832,
           "size": 512,
           "compressed_size": 191,
           "sha256": "7f78dd896c0efef9eac0c2db7e7f9f10682394b5a16478a306ab7188aeea9e39",
+          "label": "resource 0xdb0d78",
+          "donor": "pascal391",
           "target_offset": 14633760
         },
         {
-          "donor": "gp102",
-          "label": "gp102 resource 0x5cc51c",
-          "descriptor_va": 6079772,
+          "descriptor_va": 14359820,
           "size": 24,
           "sha256": "8dfd044c4ebd59782df05899d29447161e388adfa935e1d1bfe5b516b14d23ae",
+          "label": "resource 0xdb1d0c",
+          "donor": "pascal391",
           "target_offset": 14634288
         },
         {
@@ -1183,20 +1181,20 @@
           "target_offset": 15966652
         },
         {
-          "donor": "gp107",
-          "label": "gp107 resource 0xcf730c",
-          "descriptor_va": 13595404,
+          "descriptor_va": 13762468,
           "size": 512,
           "compressed_size": 192,
           "sha256": "a350776acb6d80ac30594f962aa6e02f9ae8080960773914648aeae7aadc504c",
+          "label": "resource 0xd1ffa4",
+          "donor": "pascal391",
           "target_offset": 15966892
         },
         {
-          "donor": "gp107",
-          "label": "gp107 resource 0xcf8260",
-          "descriptor_va": 13599328,
+          "descriptor_va": 13766392,
           "size": 24,
           "sha256": "b84cbd2a302f66b68073378c9a9989ef22b4e0e6771263c2b5478d1072b9a011",
+          "label": "resource 0xd20ef8",
+          "donor": "pascal391",
           "target_offset": 15967452
         },
         {
@@ -1208,20 +1206,20 @@
           "target_offset": 15967532
         },
         {
-          "donor": "gp107",
-          "label": "gp107 resource 0xd88f98",
-          "descriptor_va": 14192536,
+          "descriptor_va": 14355832,
           "size": 512,
           "compressed_size": 191,
           "sha256": "7f78dd896c0efef9eac0c2db7e7f9f10682394b5a16478a306ab7188aeea9e39",
+          "label": "resource 0xdb0d78",
+          "donor": "pascal391",
           "target_offset": 15967772
         },
         {
-          "donor": "gp102",
-          "label": "gp102 resource 0x5cc51c",
-          "descriptor_va": 6079772,
+          "descriptor_va": 14359820,
           "size": 24,
           "sha256": "8dfd044c4ebd59782df05899d29447161e388adfa935e1d1bfe5b516b14d23ae",
+          "label": "resource 0xdb1d0c",
+          "donor": "pascal391",
           "target_offset": 15968332
         },
         {

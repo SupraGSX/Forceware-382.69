@@ -3,3 +3,6 @@
 /source-check/
 __pycache__/
 *.pyc
+
+/ci-inputs/
+/ci-output/

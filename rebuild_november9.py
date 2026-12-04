@@ -14,6 +14,9 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     for key in m['inputs']:
         ap.add_argument('--'+key,type=Path,required=True,help='Exact stock installer'if key=='stock'else'Expanded donor nvlddmkm.sys; see REBUILDING.md')
+    # Older invocation scripts may still supply these obsolete donor flags.
+    for key in ('geforce', 'gp102', 'gp107'):
+        ap.add_argument('--' + key, type=Path, help=argparse.SUPPRESS)
     ap.add_argument('--out',type=Path,required=True)
     ap.add_argument('--sevenzip',default='7z')
     args=ap.parse_args()
@@ -71,14 +74,14 @@ def main():
         check(result,r['sha256'],r['path']);target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(result)
     require(inventory(cpl)==m['final_cpl'],'Final Control Panel payload differs')
     date=datetime.datetime.strptime(m['build_date'],'%m/%d/%Y').date()
-    repack(args.sevenzip,(stock/'Display.Driver/NvCplSetupInt.exe').read_bytes(),cpl,package/'Display.Driver/NvCplSetupInt.exe',work/'cpl.7z',work/'pack-cpl.log',build_date=date)
+    repack(args.sevenzip,(stock/'Display.Driver/NvCplSetupInt.exe').read_bytes(),cpl,package/'Display.Driver/NvCplSetupInt.exe',work/'cpl.7z',work/'pack-cpl.log',build_date=date,archive_mode=0o755)
     (package/'SHA256SUMS.txt').write_text(''.join(h+'  '+n+'\n'for n,h in sorted(inventory(package).items())))
     actual=inventory(package);generated={'Display.Driver/NvCplSetupInt.exe','SHA256SUMS.txt'}
     require(set(actual)==set(m['final_package']),'Unexpected package members')
     require(all(actual[n]==h for n,h in m['final_package'].items()if n not in generated),'Final runtime payload differs')
     launcher=inputs['stock']
     exe=root/(m['release_title']+'.exe')
-    repack(args.sevenzip,launcher,package,exe,work/'package.7z',work/'pack.log',outer=True,release_title=m['release_title'],build_date=date)
+    repack(args.sevenzip,launcher,package,exe,work/'package.7z',work/'pack.log',outer=True,release_title=m['release_title'],build_date=date,archive_mode=0o755)
     run7z(args.sevenzip,['x','-y','-o'+str(work/'package-check'),str(exe)],work/'check-package.log')
     run7z(args.sevenzip,['x','-y','-o'+str(work/'cpl-check'),str(package/'Display.Driver/NvCplSetupInt.exe')],work/'check-cpl.log')
     require(inventory(work/'package-check')==actual,'Final EXE extraction differs')

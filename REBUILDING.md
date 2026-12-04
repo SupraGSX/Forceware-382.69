@@ -8,16 +8,15 @@ This guide covers **November 9, 2026**. **382.69 is the project's custom version
 |---|---|
 | [368.81 XP installer](https://us.download.nvidia.com/Windows/368.81/368.81-desktop-winxp-32bit-international.exe), `--stock` | `eaaef0650b6c6a99a2ed70d5e15aaf5221570ae596ca51784ff5e6fc7e5482f1` |
 | [Quadro 376.84 x86](https://us.download.nvidia.com/Windows/Quadro_Certified/376.84/376.84-quadro-grid-desktop-notebook-win8-win7-32bit-international-whql.exe), `--quadro` | `84fcd8f31466956f40f1aebc833ef4b23c30b0077e61a842257b4076e4482633` |
-| [GeForce 378.78 x86](https://us.download.nvidia.com/Windows/378.78/378.78-desktop-win8-win7-32bit-international-whql.exe), `--geforce` | `467bdc2e47f4f36330ed011520b9ac79e3051c20728a60e5a2ecebda0228152f` |
-| [GeForce 381.65 x86](https://us.download.nvidia.com/Windows/381.65/381.65-desktop-win8-win7-32bit-international-whql.exe), `--gp102` | `1de048708f30399a5f33f15b4ac3e3609db0c626b71a5596d2528c3585cb0d09` |
-| [Quadro 390.77 x86](https://us.download.nvidia.com/Windows/Quadro_Certified/390.77/390.77-quadro-desktop-notebook-win8-win7-32bit-international-whql.exe), `--gp107` | `583a7c051bbe933a558ec1c000a0077e0be0cdf03717e366d371e9b3b2006358` |
 | [GeForce 382.23 x86](https://us.download.nvidia.com/Windows/382.23/382.23-desktop-win8-win7-32bit-international-whql.exe), `--gp108` | `927f556d98494769b5a09e48edd3491a38fff52aab9b7c1f87ed9b8121c9d96b` |
 | [GeForce 391.35 x86](https://us.download.nvidia.com/Windows/391.35/391.35-desktop-win8-win7-32bit-international-whql.exe), `--pascal391` | `29d87a800925ff50a1b14c3007ab6913c375faf795185a3da5ade139b685c6db` |
 
 The first hash is for the **complete stock installer**. All other hashes are for each donor's **expanded `Display.Driver/nvlddmkm.sys`**, not its installer. Extract the donor packages with 7-Zip; if the module is stored as `nvlddmkm.sy_`, extract that CAB member too. Keep identically named modules in separate directories. No donor installation is necessary.
 
 
-The donors reconstruct all retained resources, including inactive earlier copies required for byte-exact reproduction. Final dispatch tables select the active firmware paths; GP107/GP108 use their current 391.35 integration.
+The three donor modules supply all 130 firmware placements in the November 9 package. Six placements previously sourced from 378.78 match four resources from 382.23 and two from 391.35. The four placements from 381.65 and seven from 390.77 also match 391.35. Each placement keeps its original target offset, length and SHA-256. The retained earlier GP108 data accounts for the 382.23 rebuild input. GP107 and GP108 select 391.35 at runtime.
+
+On a Linux x86-64 machine with Docker, run `ci/run.sh` from the checkout. It downloads and verifies the four NVIDIA installers in `ci-inputs/`, rebuilds with networking disabled, and writes the verified EXE to `ci-output/`. Use a fresh output directory for each run. The **Rebuild XP 32-bit installer** workflow runs the same command on manual dispatch and attaches the EXE as a workflow artifact after verification. It has read-only repository permissions.
 
 Use Python 3.9+ and `7z`:
 
@@ -25,15 +24,12 @@ Use Python 3.9+ and `7z`:
 python3 rebuild_november9.py \
   --stock inputs/368.81-desktop-winxp-32bit-international.exe \
   --quadro inputs/quadro-376.84/nvlddmkm.sys \
-  --geforce inputs/geforce-378.78/nvlddmkm.sys \
-  --gp102 inputs/geforce-381.65/nvlddmkm.sys \
-  --gp107 inputs/quadro-390.77/nvlddmkm.sys \
   --gp108 inputs/geforce-382.23/nvlddmkm.sys \
   --pascal391 inputs/geforce-391.35/nvlddmkm.sys \
   --out build-november9
 ```
 
-The output directory must not exist. The builder checks all seven input hashes, complete stock package and Control Panel inventories, 130 donor resources, guarded stock-copy ranges and final patches/templates. It verifies every resulting payload hash, rebuilds both installers, and extracts them again. It does not install or execute a driver.
+The output directory must not exist. The builder checks all four input hashes, complete stock package and Control Panel inventories, 130 donor resources, guarded stock-copy ranges and final patches/templates. It verifies every resulting payload hash, rebuilds both installers, and extracts them again. It does not install or execute a driver.
 
 The [stock-to-release manifest](sources/november9/stock-manifest.json) accounts for all **638 outer package members and 469 Control Panel members**. Of the outer members, 636 are reconstructed directly; the Control Panel installer and checksum list are generated. Compression-tool differences can change archive bytes, but runtime and nested payload hashes must match.
 

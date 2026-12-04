@@ -102,9 +102,11 @@ def inventory(root):
     return {str(p.relative_to(root)): digest(p.read_bytes()) for p in sorted(root.rglob('*')) if p.is_file()}
 
 
-def repack(executable, source, tree, destination, archive, log, outer=False, release_title="Forceware 382.69", build_date=None):
+def repack(executable, source, tree, destination, archive, log, outer=False, release_title="Forceware 382.69", build_date=None, archive_mode=None):
     epoch = int(datetime.datetime.combine(build_date, datetime.time(12), datetime.timezone.utc).timestamp())
     for item in [*tree.rglob('*'), tree]:
+        if archive_mode is not None:
+            item.chmod(archive_mode)
         os.utime(item, (epoch, epoch))
     run7z(executable, ['a', '-t7z', '-m0=lzma2', '-mx=5', '-md=32m', '-mmt=4', str(archive), '.'], log, tree)
     start = source.find(b';!@Install@!')

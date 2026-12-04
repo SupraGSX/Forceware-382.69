@@ -1,0 +1,18 @@
+{
+  "stock": {
+    "url": "https://us.download.nvidia.com/Windows/368.81/368.81-desktop-winxp-32bit-international.exe",
+    "archive_sha256": "eaaef0650b6c6a99a2ed70d5e15aaf5221570ae596ca51784ff5e6fc7e5482f1"
+  },
+  "quadro": {
+    "url": "https://us.download.nvidia.com/Windows/Quadro_Certified/376.84/376.84-quadro-grid-desktop-notebook-win8-win7-32bit-international-whql.exe",
+    "archive_sha256": "3c47de11a27dd8a9eb05851e24f91cc4884ed9b951a3a9328013ad137b614968"
+  },
+  "gp108": {
+    "url": "https://us.download.nvidia.com/Windows/382.23/382.23-desktop-win8-win7-32bit-international-whql.exe",
+    "archive_sha256": "eeb321748881f9c9b778b8d6cd726771de6a16c88fd0fc23c7267ff39e8beb2e"
+  },
+  "pascal391": {
+    "url": "https://us.download.nvidia.com/Windows/391.35/391.35-desktop-win8-win7-32bit-international-whql.exe",
+    "archive_sha256": "1687319094fbcf7bb3e45ffa713916d94ebd9c838672720558553132becd2ac3"
+  }
+}
