@@ -1,0 +1,25 @@
+{
+  "bytes": 253164540,
+  "changed": {
+    "Display.Driver/nv4_disp.dll": "7914557d78b70dbfcb7ba0cd5a7107c9cf21ba3023b286985718796da75da82d",
+    "Display.Driver/nv4_dispi.inf": "72c3f76cb430304fc68fa9eadaa84c144ea1e56cf32c9723d4ffb89a43cb886b",
+    "Forceware.exe": "730513c07148cddab927353c6fd76653575a0b7d7ee1399ccac90ccc0a53da0d",
+    "ListDevices.txt": "4f8c75b7808387b6c54a813c29c2feaf958c740ad9ae5a9f4185e132fd65076b",
+    "README-X64.txt": "9e577acbace6e7e87a5d17ec4dd3bf168c4db76822818e1926493d3a9f4a79a4",
+    "SHA256SUMS.txt": "54d04abe63ebb4bfd629f08c0379cc0e6c62cacb507f5352e6f630aee29361d9",
+    "XPSetup.cfg": "00814b0f6beb676b572eb88eb56b6c0bbc0bce717d5c6455e0033ac0ec826797",
+    "XPSetup.exe": "519f873d7b75aad7333e5a85fa1cea648c6c98095b4cf8be51fcc46f3a519b21",
+    "setup.cfg": "6ab9e88f32721eef338d3280ef8185feb5714cda99fdbf4e9f4e8f7621376fc3"
+  },
+  "checkpoint": "8207f1c462f9e20685170c6a9b977f03f65d2a9914cc11b6e5ab8ddb7fcdbb79",
+  "entry": "Forceware.exe",
+  "file": "Forceware 382.69 x64 (12-14-2026).exe",
+  "have_disk": "475fce9a511546b67b7e90c58f18c70d2fa5d0288489735c3bee260fe7ceee8a",
+  "labels": 29,
+  "nested": 472,
+  "offline": "setup.cfg",
+  "outer": 634,
+  "sha256": "2697d80cba81524d6e0bb3887622834f575a8ee4677714d95e89dbd68e3ca4cd",
+  "title": "Forceware 382.69 x64 (12-14-2026)",
+  "xp": "XPSetup.cfg"
+}

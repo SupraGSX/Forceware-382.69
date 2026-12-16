@@ -1,0 +1,46 @@
+{
+  "changes": [
+    {
+      "after": "97c1000097b1000097b0000097a1000097a0000097900000",
+      "before": "000000000000000000000000000000000000000000000000",
+      "field": "rotation classes",
+      "file_offset": "0x93afbc"
+    },
+    {
+      "after": "54fb0d00",
+      "before": "3cfb0d00",
+      "field": ".rdata virtual size",
+      "file_offset": "0x3d8"
+    },
+    {
+      "after": "e8298e00",
+      "before": "44b68f00",
+      "field": "rotation LEA displacement",
+      "file_offset": "0x585d0"
+    },
+    {
+      "after": "06000000",
+      "before": "05000000",
+      "field": "rotation count",
+      "file_offset": "0x585e6"
+    },
+    {
+      "after": "ddc6a700",
+      "before": "935ca800",
+      "field": "PE checksum",
+      "file_offset": "0x2d0"
+    }
+  ],
+  "classes": [
+    "0xc197",
+    "0xb197",
+    "0xb097",
+    "0xa197",
+    "0xa097",
+    "0x9097"
+  ],
+  "output": "7914557d78b70dbfcb7ba0cd5a7107c9cf21ba3023b286985718796da75da82d",
+  "probe_rva": "0x585cd",
+  "source": "24fa48e85c0560ba7449afcb9ffc7e21ea94b443176a2210271992ca8f518797",
+  "table_rva": "0x93afbc"
+}

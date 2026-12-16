@@ -1,0 +1,182 @@
+[
+  {
+    "row": 255,
+    "dev": "0x1b30",
+    "sub": "0x0",
+    "names": [
+      "Quadro P6000",
+      "NVIDIA Quadro P6000"
+    ]
+  },
+  {
+    "row": 266,
+    "dev": "0x1b82",
+    "sub": "0x0",
+    "names": [
+      "GeForce GTX 1070 Ti",
+      "NVIDIA GeForce GTX 1070 Ti"
+    ]
+  },
+  {
+    "row": 267,
+    "dev": "0x1b84",
+    "sub": "0x0",
+    "names": [
+      "GeForce GTX 1060 3GB",
+      "NVIDIA GeForce GTX 1060 3GB"
+    ]
+  },
+  {
+    "row": 268,
+    "dev": "0x1bb0",
+    "sub": "0x0",
+    "names": [
+      "Quadro P5000",
+      "NVIDIA Quadro P5000"
+    ]
+  },
+  {
+    "row": 269,
+    "dev": "0x1bb1",
+    "sub": "0x0",
+    "names": [
+      "Quadro P4000",
+      "NVIDIA Quadro P4000"
+    ]
+  },
+  {
+    "row": 286,
+    "dev": "0x1c30",
+    "sub": "0x0",
+    "names": [
+      "Quadro P2000",
+      "NVIDIA Quadro P2000"
+    ]
+  },
+  {
+    "row": 298,
+    "dev": "0x1c81",
+    "sub": "0x0",
+    "names": [
+      "GeForce GTX 1050",
+      "NVIDIA GeForce GTX 1050"
+    ]
+  },
+  {
+    "row": 299,
+    "dev": "0x1c82",
+    "sub": "0x0",
+    "names": [
+      "GeForce GTX 1050 Ti",
+      "NVIDIA GeForce GTX 1050 Ti"
+    ]
+  },
+  {
+    "row": 305,
+    "dev": "0x1d01",
+    "sub": "0x0",
+    "names": [
+      "GeForce GT 1030",
+      "NVIDIA GeForce GT 1030"
+    ]
+  },
+  {
+    "row": 631,
+    "dev": "0x1cb6",
+    "sub": "0x0",
+    "names": [
+      "Quadro P620",
+      "NVIDIA Quadro P620"
+    ]
+  },
+  {
+    "row": 640,
+    "dev": "0x1b02",
+    "sub": "0x0",
+    "names": [
+      "TITAN Xp",
+      "NVIDIA TITAN Xp"
+    ]
+  },
+  {
+    "row": 641,
+    "dev": "0x1b06",
+    "sub": "0x0",
+    "names": [
+      "GeForce GTX 1080 Ti",
+      "NVIDIA GeForce GTX 1080 Ti"
+    ]
+  },
+  {
+    "row": 642,
+    "dev": "0x1b83",
+    "sub": "0x0",
+    "names": [
+      "GeForce GTX 1060 6GB",
+      "NVIDIA GeForce GTX 1060 6GB"
+    ]
+  },
+  {
+    "row": 643,
+    "dev": "0x1c04",
+    "sub": "0x0",
+    "names": [
+      "GeForce GTX 1060 5GB",
+      "NVIDIA GeForce GTX 1060 5GB"
+    ]
+  },
+  {
+    "row": 644,
+    "dev": "0x1c06",
+    "sub": "0x0",
+    "names": [
+      "GeForce GTX 1060 6GB",
+      "NVIDIA GeForce GTX 1060 6GB"
+    ]
+  },
+  {
+    "row": 645,
+    "dev": "0x1c31",
+    "sub": "0x0",
+    "names": [
+      "Quadro P2200",
+      "NVIDIA Quadro P2200"
+    ]
+  },
+  {
+    "row": 646,
+    "dev": "0x1c83",
+    "sub": "0x0",
+    "names": [
+      "GeForce GTX 1050",
+      "NVIDIA GeForce GTX 1050"
+    ]
+  },
+  {
+    "row": 647,
+    "dev": "0x1cb1",
+    "sub": "0x0",
+    "names": [
+      "Quadro P1000",
+      "NVIDIA Quadro P1000"
+    ]
+  },
+  {
+    "row": 648,
+    "dev": "0x1cb2",
+    "sub": "0x0",
+    "names": [
+      "Quadro P600",
+      "NVIDIA Quadro P600"
+    ]
+  },
+  {
+    "row": 649,
+    "dev": "0x1cb3",
+    "sub": "0x0",
+    "names": [
+      "Quadro P400",
+      "NVIDIA Quadro P400"
+    ]
+  }
+]

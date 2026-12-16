@@ -1,0 +1,68 @@
+{
+  "nv4_disp.dll": {
+    "inputs": {
+      "RT00.BIN": "ee096cb5d04d83e0974e4000b415f456801668b095fc45bb8c5eadfd214c727a",
+      "RT00.DAT": "24fa48e85c0560ba7449afcb9ffc7e21ea94b443176a2210271992ca8f518797"
+    },
+    "local": 0,
+    "primary": 40,
+    "rows": 19,
+    "sha256": "24fa48e85c0560ba7449afcb9ffc7e21ea94b443176a2210271992ca8f518797",
+    "stock": 6
+  },
+  "nv4_mini.sys": {
+    "inputs": {
+      "RT01.BIN": "509498d4e606aea123f10d08659007431a5c96ee2f5a8f0e73c0450204b553dd",
+      "RT01.DAT": "3dd492988a7a6ed310511cb8c7500788911f24fc4a453dd796c11987450f3c73"
+    },
+    "local": 23,
+    "primary": 968,
+    "rows": 308,
+    "sha256": "3dd492988a7a6ed310511cb8c7500788911f24fc4a453dd796c11987450f3c73",
+    "stock": 57
+  },
+  "nvDispS.dll": {
+    "inputs": {
+      "RT02.BIN": "4edb04de7ce8e1002bc42b1c9a64776d470e27c56ae23a4e2dae7c4d057cf2bb",
+      "RT02.DAT": "dc5a65d58b598f6ab75df5e42ff404ad696ab119977a06a22df7c38bed791e0f"
+    },
+    "local": 0,
+    "primary": 30,
+    "rows": 6,
+    "sha256": "88ee95c42a5c9e6028103b6a5d45980b6cfdb7db6f3db80949252fd95b67c9f7",
+    "stock": 0
+  },
+  "nvapi64.dll": {
+    "inputs": {
+      "RT03.BIN": "0f91ed5cbb77bf68707e42b27901556f9e71543ef41b53ccb3395ab5afc09881",
+      "RT03.DAT": "6b6bdab8534b37e9681ef1c026288dd35ff19bdc5c7838da4e4044d4cfbb2937"
+    },
+    "local": 0,
+    "primary": 40,
+    "rows": 10,
+    "sha256": "a2f6f75c4d8d3c50b50553c0e5bbba01ff1ed2bc25c7a68feddbf080099f25ce",
+    "stock": 0
+  },
+  "nvcuda64.dll": {
+    "inputs": {
+      "RT04.BIN": "f933339d8439f2eed82b8f5de4265e3ac58060f1b65f4686aaf0e76b6b6bb72e",
+      "RT04.DAT": "ecc1cae0571ed2cbe3fac9ed6c8649f6991218bb521484af6d8939ad377a9a54"
+    },
+    "local": 0,
+    "primary": 0,
+    "rows": 1,
+    "sha256": "c42bad00083f9431575313545ecdd5458ed737f00065bda28209b151d8228b7a",
+    "stock": 1
+  },
+  "nvopencl64.dll": {
+    "inputs": {
+      "RT05.BIN": "51da481ecacaa91848a2e9d5bc51dc27f7a8786d0e4524ddc2c17a3c1716035b",
+      "RT05.DAT": "5d6dd35445c8e89b9508a47a81ba8cff7fe8ffc47709d3c93497846563150914"
+    },
+    "local": 0,
+    "primary": 0,
+    "rows": 1,
+    "sha256": "b44db051000b0e4c7a17342ead8fedf2900fc306a965dd25498539cfb699df13",
+    "stock": 1
+  }
+}

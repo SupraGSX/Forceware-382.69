@@ -6,3 +6,5 @@ sources/october31/templates/** -text -whitespace
 sources/november1/templates/** -text -whitespace
 
 sources/november9/templates/** -text -whitespace
+sources/december16/x64/evidence/constructors.csv -text whitespace=cr-at-eol
+sources/december16/x64/evidence/miniport-sites.csv -text whitespace=cr-at-eol

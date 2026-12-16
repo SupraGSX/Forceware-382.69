@@ -1,0 +1,186 @@
+section,x86_rva,span,changed,kind,amd64_rvas,purpose
+.text,0x432190,5,5,mapped,0x11393,Audio descriptor selection and timing budget
+.text,0x4336dd,1,1,mapped,0x12ba0,DP capability read length
+.text,0x433705,4,4,mapped,0x12bd4,DP extended capabilities
+.text,0x433cc2,3,3,mapped,0x132ad 0x132de 0x1333a 0x133b7,DP link pair table and bounds
+.text,0x433cce,1,1,mapped,0x132ad 0x132de 0x1333a 0x133b7,DP link pair table and bounds
+.text,0x433cdf,3,3,mapped,0x132ad 0x132de 0x1333a 0x133b7,DP link pair table and bounds
+.text,0x433cf4,3,3,mapped,0x132ad 0x132de 0x1333a 0x133b7,DP link pair table and bounds
+.text,0x433d1f,3,3,mapped,0x132ad 0x132de 0x1333a 0x133b7,DP link pair table and bounds
+.text,0x433d49,6,6,mapped,0x1337b,Trained depth during link training
+.text,0x433d5b,3,3,mapped,0x132ad 0x132de 0x1333a 0x133b7,DP link pair table and bounds
+.text,0x433d62,3,3,mapped,0x133b7,DP link pair lookup operand
+.text,0x438906,11,11,mapped,0x187a9,GP107 probe order
+.text,0x43b920,6,5,mapped,0x1c070,Full cached audio discovery
+.text,0x43c6cd,13,13,mapped,0x1cc34,Preserve request across DP preparation
+.text,0x43c737,18,17,mapped,0x1cca5,Return trained rate and lane count
+.text,0x43c8f6,7,6,mapped,0x1ce5f,DP sink audio discovery
+.text,0x43c992,11,11,mapped,0x1cf0d,Clear saved DP request
+.text,0x43caaa,3,3,mapped,0x1d021,Full bounded EDID audio projection
+.text,0x43dff4,8,7,mapped,0x1e739,Full training at HBR2 and HBR3
+.text,0x4466f0,3,3,mapped,0x27d12,EDID timing augmentation
+.text,0x44672c,3,3,mapped,0x27d53,Refresh primary summary
+.text,0x4467a6,8,8,mapped,0x27e89,Initial HDMI limits
+.text,0x447eee,6,6,mapped,0x29e71,Trained depth during recalculation
+.text,0x44889e,11,11,mapped,0x2aaf6,Refreshed HDMI limits
+.text,0x44b209,3,3,mapped,0x2e1c2 0x994f27,Scaling and timing preference
+.text,0x45f7ab,3,3,mapped,0x455be,Late Pascal registration
+.text,0x49c211,5,5,mapped,0x4bcbc,PMU cleanup on first-load failure
+.text,0x4c3b13,1,1,mapped,0xbb5e3 0xbb5f3 0xbb69c 0x542fe0,DFP adapter extension
+.text,0x4c3b1d,1,1,mapped,0xbb5e3 0xbb5f3 0xbb69c 0x542fe0,DFP adapter extension
+.text,0x4c3ba1,1,1,mapped,0xbb5e3 0xbb5f3 0xbb69c 0x542fe0,DFP adapter extension
+.text,0x51e870,9,9,registered methods,0x129a9d 0x129aa8 0x129ab3,Native DPU resource dispatch with registered per-die getters
+.text,0x546685,5,5,mapped,0x158af2,Public clock bounds
+.text,0x547a4a,3,3,mapped,0x15abc5 0x15abdf 0x15ac26 0x15ac50 0x15ac6d 0x15acb5 0x15acde 0x15acf7,RM product lookup and counts
+.text,0x547a54,1,1,mapped,0x15abdf 0x15ac26 0x15acb5,RM product lookup operands
+.text,0x547a93,3,3,mapped,0x15abc5 0x15abdf 0x15ac26 0x15ac50 0x15ac6d 0x15acb5 0x15acde 0x15acf7,RM product lookup and counts
+.text,0x547a9c,3,3,mapped,0x15abdf 0x15ac26 0x15acb5,RM product lookup operands
+.text,0x547aaf,1,1,mapped,0x15abc5 0x15abdf 0x15ac26 0x15ac50 0x15ac6d 0x15acb5 0x15acde 0x15acf7,RM product lookup and counts
+.text,0x547ad3,3,3,mapped,0x15abc5 0x15abdf 0x15ac26 0x15ac50 0x15ac6d 0x15acb5 0x15acde 0x15acf7,RM product lookup and counts
+.text,0x547b03,3,3,mapped,0x15abc5 0x15abdf 0x15ac26 0x15ac50 0x15ac6d 0x15acb5 0x15acde 0x15acf7,RM product lookup and counts
+.text,0x547b0c,3,3,mapped,0x15abdf 0x15ac26 0x15acb5,RM product lookup operands
+.text,0x547b1f,1,1,mapped,0x15abc5 0x15abdf 0x15ac26 0x15ac50 0x15ac6d 0x15acb5 0x15acde 0x15acf7,RM product lookup and counts
+.text,0x547b43,3,3,mapped,0x15abc5 0x15abdf 0x15ac26 0x15ac50 0x15ac6d 0x15acb5 0x15acde 0x15acf7,RM product lookup and counts
+.text,0x568b90,6,5,mapped,0x1803f7,Board object transport
+.text,0x582d51,4,4,mapped,0x19e455,Legacy EDID read length
+.text,0x59a973,6,5,mapped,0x1b9be1,Invalidate both saved adapter records
+.text,0x59ad70,7,7,mapped,0x1ba0b0,Adapter identity and type 2 limit
+.text,0x5b7caf,6,6,mapped,0x1dca92 0x1dcaff,PMU argument blocks
+.text,0x5b7d09,6,6,mapped,0x1dca92 0x1dcaff,PMU argument blocks
+.text,0x5d9152,7,7,mapped,0x204aac 0x204b4f 0x204b8d,Clock reset and PG statistics
+.text,0x5d91d3,6,5,mapped,0x204aac 0x204b4f 0x204b8d,Clock reset and PG statistics
+.text,0x5d91fe,27,26,mapped,0x204aac 0x204b4f 0x204b8d,Clock reset and PG statistics
+.text,0x623362,6,6,mapped,0x25d0e9,SEC2 and DPU final metadata
+.text,0x635f40,5,5,mapped,0x273b79 0x273c1e,DDR4 VREF read and merge
+.text,0x636605,4,4,mapped,0x2742e0,Memory script delay
+.text,0x63c1a4,6,5,mapped,0x27add4 0x31ebda 0x31ecf8,ACR RPC transport
+.text,0x644330,4,4,mapped,0x2838f2,DDR4 barrel
+.text,0x657b32,10,10,mapped,0x298a87,DPU interrupt status and acknowledge
+.text,0x657b46,6,5,mapped,0x298a87,DPU interrupt status and acknowledge
+.text,0x657f57,3,3,x86 branch repair,0x2991b2,x86 branch repair at the displaced interrupt handler
+.text,0x657f9d,4,4,mapped,0x298fcc,DPU shared memory
+.text,0x65813f,6,6,mapped,0x2991b2,DPU display routing
+.text,0x6582b0,4,4,mapped,0x299379 0x29939b,DPU inline reset and handoff
+.text,0x6582d1,10,10,mapped,0x299379 0x29939b,DPU inline reset and handoff
+.text,0x6586b7,12,11,mapped,0x299800,DPU head command
+.text,0x697640,5,5,mapped,0x2e6f38,Memory planner
+.text,0x698b66,7,6,mapped,0x2e888e 0x2e88c2 0x2e8933,"DDR4 drive, QUSE and calibration"
+.text,0x698b87,7,6,mapped,0x2e888e 0x2e88c2 0x2e8933,"DDR4 drive, QUSE and calibration"
+.text,0x698beb,4,4,mapped,0x2e888e 0x2e88c2 0x2e8933,"DDR4 drive, QUSE and calibration"
+.text,0x6a3b9c,7,7,mapped,0x2f5b0c,GP107 SDM
+.text,0x6b23f0,5,5,mapped,0x307929,GP108 copy-engine map
+.text,0x6c5e85,6,5,mapped,0x27add4 0x31ebda 0x31ecf8,ACR RPC transport
+.text,0x6c5f77,6,5,mapped,0x27add4 0x31ebda 0x31ecf8,ACR RPC transport
+.text,0x6ce920,6,6,mapped,0xcb132,VPR registered callback
+.text,0x6d3171,8,8,mapped,0x32e499,SCDC recovery and read request
+.text,0x6e1668,10,9,mapped,0x33f029,DPU interrupt enable
+.text,0x6e3b64,10,10,mapped,0x341bb9,DPU state snapshot
+.text,0x6e3d31,6,5,mapped,0x341d98 0x341dac 0x341db6,Adapter limit before TMDS replication and RGB depth
+.text,0x6e3d4e,6,5,mapped,0x341d98 0x341dac 0x341db6,Adapter limit before TMDS replication and RGB depth
+.text,0x6ecc05,5,5,mapped,0x34cc40,DDR4 periodic calibration
+.text,0x708300,5,5,mapped,0x36cba2,GP107 topology information
+.text,0x71698b,8,8,mapped,0x37e03a,SEC2 final boot descriptor
+.text,0x7171e4,4,4,mapped,0x37e832,WPR configuration
+.text,0x71fb20,9,9,mapped,0x3888f0,PMGR teardown
+.text,0x71fd99,6,6,mapped,0x388c25,PMGR load
+.text,0x71fe90,5,5,mapped,0x388d50,PMGR tables
+.text,0x7205c0,6,6,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x727d92,6,6,mapped,0x391d4a,MS command formatting
+.text,0x727ee0,5,5,mapped,0x391f67,PG update
+.text,0x727fc1,6,6,mapped,0x39206f,PG cached value
+.text,0x728325,10,10,mapped,0x3924b8,PG clock filter
+.text,0x728369,6,5,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x728378,6,6,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x7286a7,3,3,mapped,0x39288b,PG object creation
+.text,0x72bafe,10,10,mapped,0x3962ce,Canceled sequence cleanup
+.text,0x72d688,6,6,mapped,0x39823c,DMEM workspace
+.text,0x72d8de,6,6,mapped,0x3984e1,ACR command envelope
+.text,0x72daf7,7,6,mapped,0x398719,PMU service
+.text,0x72db20,10,10,mapped,0x398743,PMU post-service check
+.text,0x72db2e,5,5,mapped,0x39874f,PMU deadline recovery
+.text,0x72dba3,6,5,mapped,0x3987e4,Early INIT
+.text,0x72dcee,6,5,mapped,0x39893f,Late INIT
+.text,0x72eb20,5,5,mapped,0x399ae0,Release mappings on PMU teardown
+.text,0x72ec20,8,8,mapped,0x39744b 0x399b1a,INIT normalization and native reader
+.text,0x730190,6,6,mapped,0x39b711,PMU buffer initialization
+.text,0x73041b,6,5,mapped,0x39ba47,PMU buffer table
+.text,0x737080,9,9,mapped,0x3a3c40,ROM transport
+.text,0x73c056,10,10,mapped,0x3a9bf1,Voltage commands
+.text,0x73f440,7,6,mapped,0x3ad83e,Voltage policy
+.text,0x740102,7,6,mapped,0x3ae747,Voltage device
+.text,0x74199f,7,6,mapped,0x3b04aa,Voltage rail
+.text,0x7451c0,6,6,mapped,0x3b4513,Bus acknowledgement
+.text,0x74a763,6,6,mapped,0x3ba611,Performance information
+.text,0x74b230,10,10,mapped,0x3bb20d,Performance table 2
+.text,0x74b500,6,5,mapped,0x3bb66d,Performance table 0
+.text,0x74b590,6,5,mapped,0x3bb77d,Performance table 1
+.text,0x74b68a,6,6,mapped,0x3bb91f,Performance load
+.text,0x74b75e,6,6,mapped,0x3bba38,Performance unload
+.text,0x74b851,4,4,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x74b8b1,4,4,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x75d4d0,8,8,mapped,0x3d1200,Effective limits
+.text,0x762ee9,4,4,mapped,0x3d8112,VFE callback
+.text,0x762fed,3,3,mapped,0x3d824d,GP107 VFE BIOS equations
+.text,0x763295,6,6,mapped,0x3d857b,Curve limits
+.text,0x763af1,5,5,mapped,0x3d8ecb 0x3d8ed3,Blocking and queued curves
+.text,0x76b390,5,5,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x76b5c1,12,11,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x76f03c,7,7,mapped,0x3e6608,Compact memory plan
+.text,0x76f258,8,8,mapped,0x3e68e6,Clock controller disable
+.text,0x76f31d,5,5,mapped,0x3e6a03,Clock transition
+.text,0x775b70,7,7,mapped,0x3ee697,Fan queries
+.text,0x775c36,7,7,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x775ed0,10,10,mapped,0x3eeab0,Fan load
+.text,0x776150,6,5,mapped,0x3eedf0,Fan device
+.text,0x776210,6,5,mapped,0x3eef10,Fan controller
+.text,0x7790fb,10,10,mapped,0x3f246a,Clock commands
+.text,0x779885,6,6,mapped,0x3f2d81,Calibration fuse selection
+.text,0x7798f0,5,5,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x779a43,7,6,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x779a56,8,8,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x77a4b0,5,5,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x77a611,8,8,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x77aff0,6,6,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x77b0cf,6,6,mapped,0x3f4b7c,Event controller
+.text,0x77b1c7,7,6,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x77c070,5,5,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x77c16e,7,6,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x77c5e0,5,4,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x77c743,7,6,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x77d870,5,5,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x77ef6c,7,6,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x78c502,6,6,mapped,0x40a349,Paired mode commands
+.text,0x78c57a,7,7,mapped,0x40a3c7,TMDS budget
+.text,0x7b7eca,6,6,mapped,0x43ffb2,DPU initial packet
+.text,0x7b7f49,6,6,mapped,0x440068,DPU initial queue
+.text,0x806b85,8,7,mapped,0x49edb4,PMGR type 11 policy flag
+.text,0x80a072,6,5,mapped,0x4a2bac,PMGR type 11 BIOS flag
+.text,0x812520,3,3,mapped,0x4accb4,ROM descriptor
+.text,0x812610,5,5,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x817f82,10,10,mapped,0x4b382d,PG row
+.text,0x817fdd,5,5,mapped,0x4b3890,Parsed PG table
+.text,0x819444,6,6,mapped,0x4b5260,PSI commands
+.text,0x81a2b0,5,5,mapped,0x4b63e0,PERFMON start
+.text,0x81a373,6,6,mapped,0x4b64f0,PERFMON stop
+.text,0x81a380,11,10,mapped,0x4b6520,PERFMON synchronous counter read
+.text,0x81a616,5,5,mapped,0x4b685d,PERFMON initialization
+.text,0x81a808,6,6,mapped,0x4b6a8d,PERFMON unload
+.text,0x82f2aa,4,4,historical provider,,Earlier resource provider is absent from the selected late Pascal constructors
+.text,0x8642b0,55,55,mapped,0x50ed7b,Vendor data priority
+.text,0x874911,5,4,mapped,0x51dd70,Public RM release
+_NVTEXT3,0x88b86a,20,19,mapped,0x1e739,Full training at HBR2 and HBR3
+.rdata,0x89be14,1,1,mapped,0x542fe0,Extended DFP allocation size
+.rdata,0xb6b180,3,3,mapped,0x837f50 0x838158,GP102 secure and SEC2 image constructors
+.rdata,0xb6b284,3,3,mapped,0x837f50 0x838158,GP102 secure and SEC2 image constructors
+.rdata,0xb6b2c8,3,3,mapped,0x8381e0 0x8383e8,GP104 secure and SEC2 image constructors
+.rdata,0xb6b3cc,3,3,mapped,0x8381e0 0x8383e8,GP104 secure and SEC2 image constructors
+.rdata,0xb6b410,3,3,mapped,0x838470 0x838678,GP106 secure and SEC2 image constructors
+.rdata,0xb6b514,3,3,mapped,0x838470 0x838678,GP106 secure and SEC2 image constructors
+.data,0xc52290,5,4,preserved signed data,0x936f7f,Preserve the signed AMD64 COPP certificate including its original model label
+PAGE,0xc648b1,4,4,mapped,0x2e1c2 0x994f27,Scaling and timing preference
+.rsrc,0xc6a474,2,2,mapped,0x99a950,Fixed PE file and product version
+.rsrc,0xc6a47c,2,2,mapped,0x99a950,Fixed PE file and product version
+.rsrc,0xc6a5a0,9,4,mapped,0x99aa7e,Resource version string
+.rsrc,0xc6a5e0,7,4,mapped,0x99aab0,Resource file version
+.rsrc,0xc6a76c,9,4,mapped,0x99ac4a,Resource version string
+.rsrc,0xc6a7b0,7,4,mapped,0x99ac80,Resource product version

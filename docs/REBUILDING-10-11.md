@@ -146,7 +146,7 @@ Validate installation and rendering before high-bandwidth modes, following [sect
 
 XP 368.81 already contains substantial Pascal hardware and graphics-class support. Miniport routines at preferred VAs `0x6010F0`, `0x6F8A60` and `0x600EC0` correspond to Pascal page-pool, GPC/PES-mask and attribute-buffer operations. The display DLL recognizes graphics class `0xC197` and a Pascal channel-class path.
 
-The patches connect and correct this implementation. Windows 7 binaries supply selected firmware resources; XP retains its own operating-system interfaces and rendering/compiler machinery. Descriptive internal names here are inferred from disassembly and behavior, rather than NVIDIA source symbols.
+The patches connect and correct this implementation. Windows 7 binaries supply selected firmware resources. XP retains its own operating-system interfaces, renderer and compiler. This guide infers descriptive names from disassembly and observed behavior.
 
 <a id="4-expose-the-existing-pascal-display-paths"></a>
 
@@ -500,7 +500,7 @@ The complete stock installer supplies setup, HD Audio, PhysX, nView and the othe
 
 The desktop INF work retained the selected legacy desktop entries and added/retained 57 Maxwell/Pascal records. Subsystem-qualified desktop OEM aliases are kept specific rather than broadly matching device IDs also used by mobile products. Mobile, GP100 and GP108 GPUs are excluded. All seven eligible desktop GP107 IDs are included; GTX 1050 Ti has been hardware tested, while the remaining GP107 models have not.
 
-Additional models are listed in the [README](README.md); exact device and subsystem matches are in [desktop-gpus.json](../desktop-gpus.json) and the [final INF](../templates/package/Display.Driver/nv4_dispi.inf).
+Additional models are listed in the [README](../README.md). Exact device and subsystem matches are in [desktop-gpus.json](../desktop-gpus.json) and the [final INF](../templates/package/Display.Driver/nv4_dispi.inf).
 
 The installer was also adjusted to:
 

@@ -1,0 +1,75 @@
+{
+  "images": {
+    "nv4_disp.dll": {
+      "added_rows": 19,
+      "boundaries": 40,
+      "local_continuations": 0,
+      "max_frame_bytes": 104,
+      "original_continuations": 6,
+      "original_rows": 25414,
+      "primary": 13,
+      "sha256": "24fa48e85c0560ba7449afcb9ffc7e21ea94b443176a2210271992ca8f518797"
+    },
+    "nv4_mini.sys": {
+      "added_rows": 308,
+      "boundaries": 1101,
+      "local_continuations": 10,
+      "max_frame_bytes": 696,
+      "original_continuations": 57,
+      "original_rows": 26894,
+      "primary": 241,
+      "sha256": "3dd492988a7a6ed310511cb8c7500788911f24fc4a453dd796c11987450f3c73"
+    },
+    "nvDispS.dll": {
+      "added_rows": 6,
+      "boundaries": 30,
+      "local_continuations": 0,
+      "max_frame_bytes": 104,
+      "original_continuations": 0,
+      "original_rows": 13130,
+      "primary": 6,
+      "sha256": "88ee95c42a5c9e6028103b6a5d45980b6cfdb7db6f3db80949252fd95b67c9f7"
+    },
+    "nvapi64.dll": {
+      "added_rows": 10,
+      "boundaries": 40,
+      "local_continuations": 0,
+      "max_frame_bytes": 168,
+      "original_continuations": 0,
+      "original_rows": 9898,
+      "primary": 10,
+      "sha256": "a2f6f75c4d8d3c50b50553c0e5bbba01ff1ed2bc25c7a68feddbf080099f25ce"
+    },
+    "nvcuda64.dll": {
+      "added_rows": 1,
+      "boundaries": 0,
+      "local_continuations": 0,
+      "max_frame_bytes": 0,
+      "original_continuations": 1,
+      "original_rows": 41266,
+      "primary": 0,
+      "sha256": "c42bad00083f9431575313545ecdd5458ed737f00065bda28209b151d8228b7a"
+    },
+    "nvopencl64.dll": {
+      "added_rows": 1,
+      "boundaries": 0,
+      "local_continuations": 0,
+      "max_frame_bytes": 0,
+      "original_continuations": 1,
+      "original_rows": 42020,
+      "primary": 0,
+      "sha256": "b44db051000b0e4c7a17342ead8fedf2900fc306a965dd25498539cfb699df13"
+    }
+  },
+  "load_addresses": [
+    "preferred",
+    "relocated"
+  ],
+  "per_base": {
+    "added_rows": 345,
+    "boundaries": 1211,
+    "local_continuations": 10,
+    "original_continuations": 65,
+    "primary": 270
+  }
+}

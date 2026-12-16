@@ -1,47 +1,44 @@
 # Forceware 382.69
 
-Custom NVIDIA 368.81-based driver for **Windows XP 32-bit**, adding Maxwell/Pascal desktop GPUs and improvements to rendering, display connections and NVIDIA Control Panel.
+Custom NVIDIA 368.81-based graphics driver for Windows XP with additional Maxwell and Pascal desktop GPUs.
 
-**Current stable: [11-9-2026](https://github.com/SupraGSX/Forceware-382.69/releases/tag/382.69-2026-11-09)**
+## [December 16, 2026 release](https://github.com/SupraGSX/Forceware-382.69/releases/tag/382.69-2026-12-16)
 
-Fixes DDR4 GT 1030 display corruption, improves GP107/GP108 power management and fan-controller handling, and enables GP107 DisplayPort HBR3 selection with improved monitor-timing detection.
+Choose the installer for your **Windows edition**. Install only one.
+
+| Windows edition | Installer | Status |
+| --- | --- | --- |
+| Windows XP 32-bit | [Download x86](https://github.com/SupraGSX/Forceware-382.69/releases/download/382.69-2026-12-16/Forceware.382.69.x86.12-16-2026.exe) | Standard |
+| Windows XP Professional x64 Edition SP2 | [Download x64](https://github.com/SupraGSX/Forceware-382.69/releases/download/382.69-2026-12-16/Forceware.382.69.x64.12-16-2026.exe) | Experimental |
+
+This release adds the XP x64 installer, restores [Pascal display rotation](https://github.com/SupraGSX/Forceware-382.69/issues/34) and reduces NVIDIA Control Panel stack usage during multi-GPU startup to address RUNDLL errors.
 
 ## Install
 
-Run the EXE. When upgrading, choose **Custom (Advanced) → Perform a clean installation**, then restart. If needed, reselect your primary monitor in **Windows Display Properties**.
+Keep a known-working driver and a recovery option. Run the matching EXE. When upgrading, choose **Custom (Advanced) → Perform a clean installation**, then restart. Reselect the primary monitor in **Windows Display Properties** if needed.
 
-Windows Server 2003 x86 is also supported; optional GeForce Experience is omitted there. Bundled HD Audio, PhysX and nView retain their existing versions.
+- **x86** also supports Windows Server 2003 x86. Optional GeForce Experience is omitted on Server.
+- **x64** is unsigned. Start with a backed-up test system. After extraction, `Forceware.exe` selects the setup profile automatically. Run `setup.exe` directly for the offline profile without GeForce Experience. Windows Server 2003 x64 is untested.
 
 ## Additional desktop GPUs
 
-Added over stock 368.81:
+- **GeForce Maxwell** — GTX 970, 980, 980 Ti and GTX TITAN X, plus additional desktop OEM variants of GTX 950 and 960.
+- **GeForce Pascal** — GT 1030, GTX 1050, 1050 Ti, 1060 (3/5/6 GB), 1070, 1070 Ti, 1080, 1080 Ti, TITAN X and TITAN Xp.
+- **Quadro** — M4000, M5000, M6000, M6000 24GB, P400, P600, P620, P1000, P2000, P2200, P4000, P5000 and P6000.
 
-- **GeForce Maxwell:** GTX 970, 980, 980 Ti and GTX TITAN X; additional desktop OEM variants of GTX 950 and 960.
-- **GeForce Pascal:** GT 1030; GTX 1050, 1050 Ti, 1060 (3/5/6 GB), 1070, 1070 Ti, 1080, 1080 Ti, TITAN X and TITAN Xp.
-- **Quadro:** M4000, M5000, M6000, M6000 24GB, P400, P600, P620, P1000, P2000, P2200, P4000, P5000 and P6000.
+Both packages retain their respective stock 368.81 INF entries. The x64 package includes the same 39 added desktop IDs. Some original notebook and OEM entries differ between editions. Added support excludes GP100 and GP108 models other than GT 1030. A listed ID does not establish compatibility with every board. See the [hardware ID comparison](sources/december16/x64/evidence/hardware-ids.csv).
 
-All original 368.81 INF files and device entries are retained, including notebook/OEM models. Newly added cards are desktop models; GP100 and GP108 models other than GT 1030 are excluded. INF inclusion does not establish individual model compatibility.
+## Features and testing
 
-## Improvements
-
-- **Runtime:** Pascal initialization, clock/power management, request completion and reset handling, including GT 1030 DDR4 memory-clock programming. The older-GPU boot repair and native PMU worker ownership are retained.
-- **Rendering and compute:** OpenGL, CUDA, OpenCL and GPU PhysX corrections, plus voltage-control and monitoring improvements.
-- **DisplayPort:** HBR2/HBR3 selection and training, startup and sleep/wake recovery, automatic 8-bit fallback, and scaling within the trained link's bandwidth. GP107 is no longer restricted to HBR2.
-- **HDMI:** Corrected HDMI identification, source/monitor/adapter-aware limits, SCDC setup and recovery, and native scaling. Eligible Fermi, Kepler and Maxwell 1 paths allow up to 340 MHz; eligible Maxwell 2/Pascal paths allow up to 594 MHz. DVI retains its own limits.
-- **Control Panel:** Restored Customize, separate Scaling and Overscan pages, and View system topology with EDID loading.
-
-## Tested hardware and limits
-
-- November 9 has user-reported hardware validation on **Quadro M4000, GTX 1050 Ti, GT 640, and both GDDR5 and DDR4 GT 1030**. The DDR4 GT 1030 also passed a clean installation/reboot and six checked GDI/Direct3D/OpenGL rendering and relaunch cycles at 3440×1440 over HDMI.
-- GTX 1050 Ti DisplayPort was confirmed at **3440×1440/175 Hz, HBR3 ×4, RGB 8-bit** during testing of the included link policy. Supported modes still depend on the card, cable, monitor and successful training. This does not establish DSC, HDR or MST support.
-- Automatic DisplayPort scaling requires a preferred timing matching the requested refresh; it does not automatically carry a higher desktop refresh into lower-resolution games. Explicit supported higher-refresh modes remain available.
-- HDMI output was confirmed at 543.5 MHz on Pascal and 319.75 MHz on GT 640. Exact 594 MHz output and universal 340 MHz operation remain unverified. HDMI has no DisplayPort-style link-quality fallback; overscan resizing depends on the timing.
-- Quadro P620 passed earlier firmware-integration testing; the latest changes have not been requalified on it. P2200 and other untested models remain unconfirmed. Bounded tests do not establish all-board or long-run stability, or resolution of every reported freeze. Full GeForce Experience operation remains unverified.
+- **December 16** — The x86 rotation change passed 90°, 180°, 270° and return-to-landscape tests on a GTX 1080 Ti. The Control Panel change passed offline tests on both architectures. Live multi-GPU startup still needs confirmation.
+- **XP x64** — An earlier build installed through Device Manager on a GTX 1080 Ti and passed Direct3D 9, OpenGL, CUDA and OpenCL readback tests in both 64-bit and 32-bit applications. The new rotation and startup changes have offline coverage only on x64. A full graphical installation and GP107/GP108 operation remain unverified on x64.
+- **XP x86** — The November 9 base was hardware-tested on Quadro M4000, GTX 1050 Ti, GT 640 and both GDDR5 and DDR4 GT 1030. It includes Pascal initialization, power, monitoring and reset improvements, the DDR4 GT 1030 memory-clock correction, and OpenGL, CUDA, OpenCL and PhysX fixes. P620 passed earlier tests. P2200 remains unconfirmed.
+- **DisplayPort** — HBR2/HBR3 selection, link training, sleep/wake recovery, 8-bit fallback and scaling within the link budget. A GTX 1050 Ti reached 3440×1440 at 175 Hz over HBR3 ×4, 8-bit RGB on x86. Automatic scaling requires a preferred timing at the requested refresh. DSC, HDR and MST remain unverified.
+- **HDMI** — Limits account for the GPU, monitor and adapter. Eligible Fermi, Kepler and first-generation Maxwell paths allow up to 340 MHz. Eligible later Maxwell and Pascal paths allow up to 594 MHz. Tests on x86 reached 319.75 MHz on GT 640 and 543.5 MHz on Pascal. The ceilings are not guaranteed. DVI keeps its own limits.
+- **Control Panel** — Customize, separate Scaling and Overscan pages, and View system topology with EDID loading. Full GeForce Experience operation remains unverified.
 
 ## Source and rebuilding
 
-See [REBUILDING.md](REBUILDING.md) for the November 9 reconstruction from **stock 368.81**, exact input/output hashes, patch sources and qualification limits. No earlier Forceware release is required.
-
-The repository provides the patcher, added C/assembly routines and installer templates. **382.69 is this project's custom release number**, based on NVIDIA 368.81.
+[Rebuild both installers](REBUILDING.md) from stock NVIDIA 368.81 and the listed firmware inputs. The guide includes SHA-256 checksums and test instructions. **382.69** is the project's custom version number.
 
 Original project code and documentation use [GPL-3.0-only](LICENSE), with a narrow [NVIDIA integration exception](NVIDIA-EXCEPTION.txt). Distributed modifications to covered code must include corresponding source under GPLv3. NVIDIA binaries, firmware and vendor-derived material retain their existing terms.

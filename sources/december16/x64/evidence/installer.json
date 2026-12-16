@@ -1,0 +1,15 @@
+{
+  "package_files": 631,
+  "panel_files": 472,
+  "sha256": "8207f1c462f9e20685170c6a9b977f03f65d2a9914cc11b6e5ab8ddb7fcdbb79",
+  "file": "Forceware-382.69-XP-x64-E32-2026-12-14.exe",
+  "bytes": 253153056,
+  "layout": "e17cc4cbec7eaf1df2d8079b4eea337fcea7187b3bebf4b91bdef5f326bf63f9",
+  "models": {
+    "device_ids": 282,
+    "display_infs": 43,
+    "hardware_ids": 2004,
+    "main_inf_models": 207
+  },
+  "reextracted": true
+}

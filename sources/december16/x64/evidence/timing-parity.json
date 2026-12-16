@@ -1,0 +1,55 @@
+{
+  "eight_standard_timings": {
+    "added_row_differences": 0,
+    "added_rows": 1024,
+    "architecture_differences": 255,
+    "clock_delta_10khz": [
+      1,
+      1
+    ],
+    "mode_comparisons": 512,
+    "readback_comparisons": 512,
+    "records": 256,
+    "records_gaining_modes": 256,
+    "refresh_delta_millihz": [
+      2,
+      35
+    ],
+    "replaced_rows": 0,
+    "reported_lengths": {
+      "256": 256
+    },
+    "stock_amd64_compared": 256,
+    "stock_different_rows": 995,
+    "stock_x86_compared": 256
+  },
+  "load_addresses": [
+    "preferred",
+    "relocated"
+  ],
+  "miniport": "3dd492988a7a6ed310511cb8c7500788911f24fc4a453dd796c11987450f3c73",
+  "one_standard_timing": {
+    "added_row_differences": 0,
+    "added_rows": 1152,
+    "architecture_differences": 171,
+    "clock_delta_10khz": [
+      1,
+      1
+    ],
+    "mode_comparisons": 768,
+    "readback_comparisons": 768,
+    "records": 384,
+    "records_gaining_modes": 384,
+    "refresh_delta_millihz": [
+      2,
+      35
+    ],
+    "replaced_rows": 0,
+    "reported_lengths": {
+      "256": 384
+    },
+    "stock_amd64_compared": 384,
+    "stock_different_rows": 171,
+    "stock_x86_compared": 384
+  }
+}

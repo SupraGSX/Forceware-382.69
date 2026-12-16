@@ -1,0 +1,77 @@
+# Original x86 changed range starts | AMD64 sites | WOW64 sites | purpose
+# In each group, the section line names source, native and optional WOW64 module.
+# A row can cover multiple related differences. Numbers are hexadecimal RVAs.
+[nv4_disp.dll nv4_disp.dll -]
+9e23 | cbe4 | - | Restore saved lanes after a DisplayPort receiver reset
+19947 | 218dc | - | Route GeForce SetEDID to native validation
+3111f | 46670 | - | Retain HDMI classification over the DVI threshold
+37e50 37e55 | 50418 | - | Initialize per-mode latch
+38280 | 4f469 | - | Accept a trained mode rate
+39273 | 50a16 | - | Prepare the active DisplayPort link
+392a9 392ae | 50a50 | - | Select mode depth
+392e5 | 50aa0 50ab5 | - | Retain the trained pair and check capacity
+39681 39686 | 50f88 | - | Start high-rate HDMI mode transaction
+3988d 39891 | 5160b 51611 | - | Preserve display state and finish transaction
+39c35 | 5169b 51c71 51fad | - | Accumulate and propagate mode failure
+3a05e | 5223a | - | Alternate DisplayPort preparation
+3a0e8 | 522e7 522ec | - | Alternate trained pair, failure and cleanup
+3b275 3b2fc 3b3b4 3b7a7 | 5407c 540bf 544b2 544fe 54594 | - | Route post-allocation ELD failures to cleanup
+3b7d3 3b7d8 | 54681 | - | Check ELD before submission
+3b7f8 | 546b0 | - | Clear a failed ELD once
+a4e1e 28fdc5 28fdc9 28fdcb 28fde9 | cf050 | - | Pascal root display class and the original out-of-line selection
+a6fc2 | d1bc6 | - | Pascal display channel
+238d70 238d75 | 7cdd80 | - | Pool-backed profile lookup
+- | 141b70 | - | AMD64-only empty compiled program handling after the XP x64 hardware fault
+[nvapi.dll nvapi64.dll nvapi.dll]
+87cb9 295a40 295a4c 295a55 | 975b2 | 87cb9 | Display driver version result and its original code fragment
+102e61 | 115e7f | 102e41 | GP107 topology results
+12b6bc | 14269b | 12b67b | Voltage information classification
+12bbcc | 142c0a | 12bb8b | Voltage status classification
+130126 | 1474bf | 1300d5 | Voltage read classification
+130526 | 1478ae | 1304d5 | Voltage write classification
+184bde | 1a8940 | 184b8e | Public system driver version
+2dbc40 | 36a5d0 | 2dbc40 | Legacy board policy dispatch
+2dc408 | 36b560 | 2dc408 | Current board policy dispatch
+[nvcuda32.dll nvcuda64.dll nvcuda32.dll]
+84c4fc | 9530e6 9530ee | 84c4fc | Extend shared Pascal capability selection
+84c5bc 84c5c1 | 953182 | 84c5bc | Select GP108 limits
+84c740 | 9530e6 9530ee 953182 | 84c740 | GP108 case logic, integrated with the native branches
+d547e0 d547e4 d547e9 | efcaa8 | d547e0 | Display build date
+d8ccdc d8cce0 d8cce5 | f3f770 | d8ccdc | Second display build date
+[nvopencl32.dll nvopencl64.dll nvopencl32.dll]
+871b0c | 97e666 97e66e | 871b0c | Extend shared Pascal capability selection
+871bcc 871bd1 | 97e702 | 871bcc | Select GP108 limits
+871d50 | 97e666 97e66e 97e702 | 871d50 | GP108 case logic, integrated with the native branches
+db76f0 db76f4 db76f9 | f671c8 | db76f0 | Display build date
+defb74 defb78 defb7d | fa9e00 | defb74 | Second display build date
+[nvoglnt.dll nvoglnt.dll nvogl32.dll]
+996249 | ed408c | 99aab9 | OpenGL display class selection on creation
+9963cb | ed4285 | 99a23b | OpenGL display class selection on release
+bccae0 bccae4 bccae9 | 1231810 | bd7acc | Display build date
+f5f7a0 f5f7a4 f5f7a8 f5f7ac f5f7b0 f5f7b4 f5f7b8 f5f7bc f5f7c0 f5f7c4 f5f7c8 f5f7cc | ed408c ed4285 | 99aab9 99a23b | Extended class order stored with each decision, selected only when 9870 is present
+[nvDispS.dll nvDispS.dll -]
+56a40 | 7f898 | - | Retain native radio enumeration
+56bf9 | 7fb2a | - | Instance-specific page routing
+56c3a | 7fba6 | - | Instance-specific page routing
+56c78 | 7fc14 | - | Instance-specific page routing
+56cc9 | 7fca6 | - | Instance-specific page routing
+56d41 | 7fd56 | - | Instance-specific page routing
+5ac8a | 8544c | - | Alternate page route
+5d578 | 89278 | - | Check for a connected digital display
+5d6a3 | 893b1 | - | Admit page after display checks
+24cda4 | 316fb8 | - | Scaling page caption
+2e1e8c | 433248 | - | Second COM factory for overscan
+[nvWsS.dll nvWsS.dll -]
+11658b 257fe7 | 18e988 | - | Expose topology and EDID controls in this page server
+[nvcpl.dll nvcpl.dll -]
+71234 71237 7123b 7123f | 875f4 875fa | - | Eight CRT and twenty-four digital bits
+71318 7131f | 876dc 876e3 | - | Digital and legacy TV masks
+119ea8 | 159339 | - | Update digital scaling cache
+12bc64 | 16ff6b | - | Native default after HDTV capability check
+1390d6 | 180402 | - | Retain native HDTV scaling choices
+13d465 | 18541a | - | Reject legacy TV in reverse lookup
+13d472 13d47c | 185426 185430 | - | Digital reverse lookup
+13d4fb | 1854e7 | - | Legacy range test
+13d50b | 1854fb | - | Digital range test
+13d52f 13d535 | 185522 | - | Relative digital index and 24-bit extent
+13d556 | 185545 | - | Digital enumeration

@@ -1,0 +1,132 @@
+432190 11393 Audio descriptor selection and timing budget
+4336dd 12ba0 DP capability read length
+433705 12bd4 DP extended capabilities
+433cc2,433cce,433cdf,433cf4,433d1f,433d5b 132ad,132de,1333a,133b7 DP link pair table and bounds
+433d49 1337b Trained depth during link training
+438906 187a9 GP107 probe order
+43b920 1c070 Full cached audio discovery
+43c6cd 1cc34 Preserve request across DP preparation
+43c737 1cca5 Return trained rate and lane count
+43c8f6 1ce5f DP sink audio discovery
+43c992 1cf0d Clear saved DP request
+43caaa 1d021 Full bounded EDID audio projection
+43dff4,88b86a 1e739 Full training at HBR2 and HBR3
+4466f0 27d12 EDID timing augmentation
+44672c 27d53 Refresh primary summary
+4467a6 27e89 Initial HDMI limits
+447eee 29e71 Trained depth during recalculation
+44889e 2aaf6 Refreshed HDMI limits
+44b209,c648b1 2e1c2,994f27 Scaling and timing preference
+45f7ab 455be Late Pascal registration
+49c211 4bcbc PMU cleanup on first-load failure
+4c3b13,4c3b1d,4c3ba1 0bb5e3,0bb5f3,0bb69c,542fe0 DFP adapter extension
+546685 158af2 Public clock bounds
+547a4a,547a93,547aaf,547ad3,547b03,547b1f,547b43 15abc5,15abdf,15ac26,15ac50,15ac6d,15acb5,15acde,15acf7 RM product lookup and counts
+568b90 1803f7 Board object transport
+582d51 19e455 Legacy EDID read length
+59a973 1b9be1 Invalidate both saved adapter records
+59ad70 1ba0b0 Adapter identity and type 2 limit
+5b7caf,5b7d09 1dca92,1dcaff PMU argument blocks
+5d9152,5d91d3,5d91fe 204aac,204b4f,204b8d Clock reset and PG statistics
+623362 25d0e9 SEC2 and DPU final metadata
+635f40 273b79,273c1e DDR4 VREF read and merge
+636605 2742e0 Memory script delay
+63c1a4,6c5e85,6c5f77 27add4,31ebda,31ecf8 ACR RPC transport
+644330 2838f2 DDR4 barrel
+657b32,657b46 298a87 DPU interrupt status and acknowledge
+657f9d 298fcc DPU shared memory
+65813f 2991b2 DPU display routing
+6582b0,6582d1 299379,29939b DPU inline reset and handoff
+6586b7 299800 DPU head command
+697640 2e6f38 Memory planner
+698b66,698b87,698beb 2e888e,2e88c2,2e8933 DDR4 drive, QUSE and calibration
+6a3b9c 2f5b0c GP107 SDM
+6b23f0 307929 GP108 copy-engine map
+6ce920 cb132 VPR registered callback
+6d3171 32e499 SCDC recovery and read request
+6e1668 33f029 DPU interrupt enable
+6e3b64 341bb9 DPU state snapshot
+6e3d31,6e3d4e 341d98,341dac,341db6 Adapter limit before TMDS replication and RGB depth
+6ecc05 34cc40 DDR4 periodic calibration
+708300 36cba2 GP107 topology information
+71698b 37e03a SEC2 final boot descriptor
+7171e4 37e832 WPR configuration
+71fb20 3888f0 PMGR teardown
+71fd99 388c25 PMGR load
+71fe90 388d50 PMGR tables
+727d92 391d4a MS command formatting
+727ee0 391f67 PG update
+727fc1 39206f PG cached value
+728325 3924b8 PG clock filter
+7286a7 39288b PG object creation
+72bafe 3962ce Canceled sequence cleanup
+72d688 39823c DMEM workspace
+72d8de 3984e1 ACR command envelope
+72daf7 398719 PMU service
+72db20 398743 PMU post-service check
+72db2e 39874f PMU deadline recovery
+72dba3 3987e4 Early INIT
+72dcee 39893f Late INIT
+72eb20 399ae0 Release mappings on PMU teardown
+72ec20 39744b,399b1a INIT normalization and native reader
+730190 39b711 PMU buffer initialization
+73041b 39ba47 PMU buffer table
+737080 3a3c40 ROM transport
+73c056 3a9bf1 Voltage commands
+73f440 3ad83e Voltage policy
+740102 3ae747 Voltage device
+74199f 3b04aa Voltage rail
+7451c0 3b4513 Bus acknowledgement
+74a763 3ba611 Performance information
+74b230 3bb20d Performance table 2
+74b500 3bb66d Performance table 0
+74b590 3bb77d Performance table 1
+74b68a 3bb91f Performance load
+74b75e 3bba38 Performance unload
+75d4d0 3d1200 Effective limits
+762ee9 3d8112 VFE callback
+762fed 3d824d GP107 VFE BIOS equations
+763295 3d857b Curve limits
+763af1 3d8ecb,3d8ed3 Blocking and queued curves
+76f03c 3e6608 Compact memory plan
+76f258 3e68e6 Clock controller disable
+76f31d 3e6a03 Clock transition
+775b70 3ee697 Fan queries
+775ed0 3eeab0 Fan load
+776150 3eedf0 Fan device
+776210 3eef10 Fan controller
+7790fb 3f246a Clock commands
+779885 3f2d81 Calibration fuse selection
+77b0cf 3f4b7c Event controller
+78c502 40a349 Paired mode commands
+78c57a 40a3c7 TMDS budget
+7b7eca 43ffb2 DPU initial packet
+7b7f49 440068 DPU initial queue
+806b85 49edb4 PMGR type 11 policy flag
+80a072 4a2bac PMGR type 11 BIOS flag
+812520 4accb4 ROM descriptor
+817f82 4b382d PG row
+817fdd 4b3890 Parsed PG table
+819444 4b5260 PSI commands
+81a2b0 4b63e0 PERFMON start
+81a373 4b64f0 PERFMON stop
+81a380 4b6520 PERFMON synchronous counter read
+81a616 4b685d PERFMON initialization
+81a808 4b6a8d PERFMON unload
+8642b0 50ed7b Vendor data priority
+874911 51dd70 Public RM release
+51e870 @129a9d,129aa8,129ab3 Native DPU resource dispatch with registered per-die getters
+657f57 ^2991b2 x86 branch repair at the displaced interrupt handler
+c52290 !936f7f Preserve the signed AMD64 COPP certificate including its original model label
+7205c0,728369,728378,74b851,74b8b1,76b390,76b5c1,775c36,7798f0,779a43,779a56,77a4b0,77a611,77aff0,77b1c7,77c070,77c16e,77c5e0,77c743,77d870,77ef6c,812610,82f2aa - Earlier resource provider is absent from the selected late Pascal constructors
+433d62 133b7 DP link pair lookup operand
+547a54,547a9c,547b0c 15abdf,15ac26,15acb5 RM product lookup operands
+89be14 542fe0 Extended DFP allocation size
+b6b180,b6b284 837f50,838158 GP102 secure and SEC2 image constructors
+b6b2c8,b6b3cc 8381e0,8383e8 GP104 secure and SEC2 image constructors
+b6b410,b6b514 838470,838678 GP106 secure and SEC2 image constructors
+c6a474,c6a47c 99a950 Fixed PE file and product version
+c6a5a0 99aa7e Resource version string
+c6a5e0 99aab0 Resource file version
+c6a76c 99ac4a Resource version string
+c6a7b0 99ac80 Resource product version

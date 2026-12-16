@@ -1,0 +1,1853 @@
+{
+  "base": "368.81 XP x64",
+  "date": "2026-12-14",
+  "display_version": "6.14.13.8269",
+  "inf": "896dd3975d93285f4b320e084ba69bf7b2efc4b8e2fc4294852925b4214239f6",
+  "install": "Use Display.Driver\\nv4_dispi.inf on XP Professional x64 SP2. Unsigned test build.",
+  "installer": "8207f1c462f9e20685170c6a9b977f03f65d2a9914cc11b6e5ab8ddb7fcdbb79",
+  "members": {
+    "dbinstaller.exe": {
+      "custom": true,
+      "expanded_sha256": "ac41f10deab183f0a05f008ceeb6458f7f5835ea60e6b765ddff42ff55bd4a99",
+      "file": "dbInstaller.exe",
+      "size": 400384,
+      "stored_sha256": "ac41f10deab183f0a05f008ceeb6458f7f5835ea60e6b765ddff42ff55bd4a99"
+    },
+    "license.txt": {
+      "custom": false,
+      "expanded_sha256": "5cb37c68707ad6b31e8637a44c9fb36f13fa3ac19ad284e279a582c2e5202b47",
+      "file": "license.txt",
+      "size": 26629,
+      "stored_sha256": "5cb37c68707ad6b31e8637a44c9fb36f13fa3ac19ad284e279a582c2e5202b47"
+    },
+    "nv4_disp.dll": {
+      "custom": true,
+      "expanded_sha256": "24fa48e85c0560ba7449afcb9ffc7e21ea94b443176a2210271992ca8f518797",
+      "file": "nv4_disp.dll",
+      "size": 10983808,
+      "stored_sha256": "24fa48e85c0560ba7449afcb9ffc7e21ea94b443176a2210271992ca8f518797"
+    },
+    "nv4_mini.sys": {
+      "custom": true,
+      "expanded_sha256": "3dd492988a7a6ed310511cb8c7500788911f24fc4a453dd796c11987450f3c73",
+      "file": "nv4_mini.sys",
+      "size": 12404096,
+      "stored_sha256": "3dd492988a7a6ed310511cb8c7500788911f24fc4a453dd796c11987450f3c73"
+    },
+    "nvapi.dll": {
+      "custom": true,
+      "expanded_sha256": "1c726a1fda0f154efd794a13c4d86fe451efa35130eda7c922b037a67188c714",
+      "file": "nvapi.dll",
+      "size": 3301376,
+      "stored_sha256": "1c726a1fda0f154efd794a13c4d86fe451efa35130eda7c922b037a67188c714"
+    },
+    "nvapi64.dll": {
+      "custom": true,
+      "expanded_sha256": "a2f6f75c4d8d3c50b50553c0e5bbba01ff1ed2bc25c7a68feddbf080099f25ce",
+      "file": "nvapi64.dll",
+      "size": 4035584,
+      "stored_sha256": "a2f6f75c4d8d3c50b50553c0e5bbba01ff1ed2bc25c7a68feddbf080099f25ce"
+    },
+    "nvcompiler32.dll": {
+      "custom": false,
+      "expanded_sha256": "d1a4750c0f29bb6545f303d42312e34bcbd1841b62bb141d94108fde71685cb3",
+      "file": "nvcompiler32.dl_",
+      "size": 35101696,
+      "stored_sha256": "5dcc6d084cfceb6e0a0fd756f3911d79f13f405a33b017c40dd70cd3028d39e3"
+    },
+    "nvcompiler64.dll": {
+      "custom": false,
+      "expanded_sha256": "76899713a16c16b007695036f43c77bc2905f8d1642ef8c485aa24eeb953599d",
+      "file": "nvcompiler64.dl_",
+      "size": 39963136,
+      "stored_sha256": "7d2c66cfa2b0e9654b0634167f22659b8951a3cc591b4740413a691d1d8625b5"
+    },
+    "nvcplsetupint.exe": {
+      "custom": true,
+      "expanded_sha256": "c8f8d9cb6b7faebdac9d08dfd122d5e944ce8c05100079e5790a33df42f90ccb",
+      "file": "NvCplSetupInt.exe",
+      "size": 108823851,
+      "stored_sha256": "c8f8d9cb6b7faebdac9d08dfd122d5e944ce8c05100079e5790a33df42f90ccb"
+    },
+    "nvcuda32.dll": {
+      "custom": true,
+      "expanded_sha256": "aebbe230333f91354c5f48b018824597cc7f7e022954896bbfdf1f7f45ee8f59",
+      "file": "nvcuda32.dll",
+      "size": 17540608,
+      "stored_sha256": "aebbe230333f91354c5f48b018824597cc7f7e022954896bbfdf1f7f45ee8f59"
+    },
+    "nvcuda64.dll": {
+      "custom": true,
+      "expanded_sha256": "c42bad00083f9431575313545ecdd5458ed737f00065bda28209b151d8228b7a",
+      "file": "nvcuda64.dll",
+      "size": 21611008,
+      "stored_sha256": "c42bad00083f9431575313545ecdd5458ed737f00065bda28209b151d8228b7a"
+    },
+    "nvcuvid32.dll": {
+      "custom": true,
+      "expanded_sha256": "592eada8acea5dbcddf722a7fc1c9b73eae76e729373f3c36b881bc93145cec7",
+      "file": "nvcuvid32.dll",
+      "size": 2976256,
+      "stored_sha256": "592eada8acea5dbcddf722a7fc1c9b73eae76e729373f3c36b881bc93145cec7"
+    },
+    "nvcuvid64.dll": {
+      "custom": true,
+      "expanded_sha256": "6eb1ce3c31842ee40df00bf6314d1e52edf048b4f8f58134b5a8781b159ed542",
+      "file": "nvcuvid64.dll",
+      "size": 4475904,
+      "stored_sha256": "6eb1ce3c31842ee40df00bf6314d1e52edf048b4f8f58134b5a8781b159ed542"
+    },
+    "nvdata.data": {
+      "custom": false,
+      "expanded_sha256": "92c6932c6b3018bf7416ee10bd9c5961e31594e6bd0d5a7d5808502222177d00",
+      "file": "nvdata.data",
+      "size": 2345364,
+      "stored_sha256": "92c6932c6b3018bf7416ee10bd9c5961e31594e6bd0d5a7d5808502222177d00"
+    },
+    "nvdispco64.dll": {
+      "custom": true,
+      "expanded_sha256": "c8dc150f87c498ddfc0919d1ed77f44efbde971cd268711f3bbe8c218f52b9b1",
+      "file": "nvdispco64.dll",
+      "size": 1922560,
+      "stored_sha256": "c8dc150f87c498ddfc0919d1ed77f44efbde971cd268711f3bbe8c218f52b9b1"
+    },
+    "nvdispgenco64.dll": {
+      "custom": true,
+      "expanded_sha256": "1989ed714ae1eb53c1916a7ce2a6948d8b670e8e1cff195b3a91c8756033aaca",
+      "file": "nvdispgenco64.dll",
+      "size": 1556992,
+      "stored_sha256": "1989ed714ae1eb53c1916a7ce2a6948d8b670e8e1cff195b3a91c8756033aaca"
+    },
+    "nvdrsdb.bin": {
+      "custom": false,
+      "expanded_sha256": "9a6070cb62555e0328223b95ef424ecacc8f16e39c1186fa0fd2035558c1e850",
+      "file": "nvdrsdb.bi_",
+      "size": 1300424,
+      "stored_sha256": "185e8fdcf562cafc90d195e2e79090a9d1a8830689328a48cb4d9dcd6947a9b7"
+    },
+    "nvencodeapi.dll": {
+      "custom": true,
+      "expanded_sha256": "b7177af137712f400121759900c3305c3cb3fa256a75ee24d8e8684fd4d449eb",
+      "file": "nvencodeapi.dll",
+      "size": 386560,
+      "stored_sha256": "b7177af137712f400121759900c3305c3cb3fa256a75ee24d8e8684fd4d449eb"
+    },
+    "nvencodeapi64.dll": {
+      "custom": true,
+      "expanded_sha256": "0a0447e08231951298d5acccf27de887393d36bb2b62cc1dc622db3a78b0285c",
+      "file": "nvencodeapi64.dll",
+      "size": 472064,
+      "stored_sha256": "0a0447e08231951298d5acccf27de887393d36bb2b62cc1dc622db3a78b0285c"
+    },
+    "nvinfo.pb": {
+      "custom": false,
+      "expanded_sha256": "28a7b84996c8384091c5f37a812e74504014b6ba454e86b54b6bd8b4910a4a76",
+      "file": "nvinfo.pb",
+      "size": 31210,
+      "stored_sha256": "28a7b84996c8384091c5f37a812e74504014b6ba454e86b54b6bd8b4910a4a76"
+    },
+    "nvogl32.dll": {
+      "custom": true,
+      "expanded_sha256": "420506a383260e1e302f425fe3b8ab31f228618846a9791db37e5f7431f2c534",
+      "file": "nvogl32.dll",
+      "size": 17575936,
+      "stored_sha256": "420506a383260e1e302f425fe3b8ab31f228618846a9791db37e5f7431f2c534"
+    },
+    "nvoglnt.dll": {
+      "custom": true,
+      "expanded_sha256": "6dd8aebc741d47b3c18e8d9571b8726de5945c12bc5eea5881ceac493ddbfb9b",
+      "file": "nvoglnt.dll",
+      "size": 26941952,
+      "stored_sha256": "6dd8aebc741d47b3c18e8d9571b8726de5945c12bc5eea5881ceac493ddbfb9b"
+    },
+    "nvopencl32.dll": {
+      "custom": true,
+      "expanded_sha256": "afb85d20c60eeddc7aea8c80436cbf0ef9b02020bb968ecc6df981f10faa4214",
+      "file": "nvopencl32.dll",
+      "size": 17943552,
+      "stored_sha256": "afb85d20c60eeddc7aea8c80436cbf0ef9b02020bb968ecc6df981f10faa4214"
+    },
+    "nvopencl64.dll": {
+      "custom": true,
+      "expanded_sha256": "b44db051000b0e4c7a17342ead8fedf2900fc306a965dd25498539cfb699df13",
+      "file": "nvopencl64.dll",
+      "size": 22073344,
+      "stored_sha256": "b44db051000b0e4c7a17342ead8fedf2900fc306a965dd25498539cfb699df13"
+    },
+    "opencl32.dll": {
+      "custom": false,
+      "expanded_sha256": "a5a063ea01ef229a6e835f344399445a0680295fa1824e4d315ddb05aadadd1a",
+      "file": "opencl32.dl_",
+      "size": 186880,
+      "stored_sha256": "03e052c9216bfe7b948a7dfd068a5295f026c38c97863d030f1de43c8eb768aa"
+    },
+    "opencl64.dll": {
+      "custom": false,
+      "expanded_sha256": "abcadfb3ac572e8d9c7744f50ccfd0370e87c40ccc55a28a9930b516de9c63f3",
+      "file": "opencl64.dl_",
+      "size": 199168,
+      "stored_sha256": "1bbf772d6784dd23f15c75632289a19b0bdf42fe06d633063d4ccb052937a6b5"
+    }
+  },
+  "models": {
+    "PCI\\VEN_10DE&DEV_06C0": {
+      "device": "06C0",
+      "inf": "nv4_dispi.inf",
+      "install": "Section001",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 480",
+      "token": "NVIDIA_DEV.06C0"
+    },
+    "PCI\\VEN_10DE&DEV_06C4": {
+      "device": "06C4",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 465",
+      "token": "NVIDIA_DEV.06C4"
+    },
+    "PCI\\VEN_10DE&DEV_06CD": {
+      "device": "06CD",
+      "inf": "nv4_dispi.inf",
+      "install": "Section001",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 470",
+      "token": "NVIDIA_DEV.06CD"
+    },
+    "PCI\\VEN_10DE&DEV_06D1": {
+      "device": "06D1",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla C2050 / C2070",
+      "token": "NVIDIA_DEV.06D1"
+    },
+    "PCI\\VEN_10DE&DEV_06D1&SUBSYS_077110DE": {
+      "device": "06D1",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla C2050",
+      "token": "NVIDIA_DEV.06D1.0771.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06D1&SUBSYS_077210DE": {
+      "device": "06D1",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla C2070",
+      "token": "NVIDIA_DEV.06D1.0772.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06D2": {
+      "device": "06D2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2070",
+      "token": "NVIDIA_DEV.06D2"
+    },
+    "PCI\\VEN_10DE&DEV_06D2&SUBSYS_077410DE": {
+      "device": "06D2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2070",
+      "token": "NVIDIA_DEV.06D2.0774.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06D2&SUBSYS_083010DE": {
+      "device": "06D2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2070",
+      "token": "NVIDIA_DEV.06D2.0830.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06D2&SUBSYS_084210DE": {
+      "device": "06D2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2070",
+      "token": "NVIDIA_DEV.06D2.0842.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06D2&SUBSYS_088F10DE": {
+      "device": "06D2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla X2070",
+      "token": "NVIDIA_DEV.06D2.088F.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06D2&SUBSYS_090810DE": {
+      "device": "06D2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2070",
+      "token": "NVIDIA_DEV.06D2.0908.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06D8": {
+      "device": "06D8",
+      "inf": "nv4_dispi.inf",
+      "install": "Section004",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 6000",
+      "token": "NVIDIA_DEV.06D8"
+    },
+    "PCI\\VEN_10DE&DEV_06D9": {
+      "device": "06D9",
+      "inf": "nv4_dispi.inf",
+      "install": "Section004",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 5000",
+      "token": "NVIDIA_DEV.06D9"
+    },
+    "PCI\\VEN_10DE&DEV_06DD": {
+      "device": "06DD",
+      "inf": "nv4_dispi.inf",
+      "install": "Section004",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 4000",
+      "token": "NVIDIA_DEV.06DD"
+    },
+    "PCI\\VEN_10DE&DEV_06DE": {
+      "device": "06DE",
+      "inf": "nv4_dispi.inf",
+      "install": "Section006",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla T20 Processor",
+      "token": "NVIDIA_DEV.06DE"
+    },
+    "PCI\\VEN_10DE&DEV_06DE&SUBSYS_077310DE": {
+      "device": "06DE",
+      "inf": "nv4_dispi.inf",
+      "install": "Section006",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla S2050",
+      "token": "NVIDIA_DEV.06DE.0773.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06DE&SUBSYS_082F10DE": {
+      "device": "06DE",
+      "inf": "nv4_dispi.inf",
+      "install": "Section006",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2050",
+      "token": "NVIDIA_DEV.06DE.082F.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06DE&SUBSYS_084010DE": {
+      "device": "06DE",
+      "inf": "nv4_dispi.inf",
+      "install": "Section006",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla X2070",
+      "token": "NVIDIA_DEV.06DE.0840.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06DE&SUBSYS_084210DE": {
+      "device": "06DE",
+      "inf": "nv4_dispi.inf",
+      "install": "Section006",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2050",
+      "token": "NVIDIA_DEV.06DE.0842.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06DE&SUBSYS_084610DE": {
+      "device": "06DE",
+      "inf": "nv4_dispi.inf",
+      "install": "Section006",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2050",
+      "token": "NVIDIA_DEV.06DE.0846.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06DE&SUBSYS_086610DE": {
+      "device": "06DE",
+      "inf": "nv4_dispi.inf",
+      "install": "Section006",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2050",
+      "token": "NVIDIA_DEV.06DE.0866.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06DE&SUBSYS_090710DE": {
+      "device": "06DE",
+      "inf": "nv4_dispi.inf",
+      "install": "Section006",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2050",
+      "token": "NVIDIA_DEV.06DE.0907.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06DE&SUBSYS_091E10DE": {
+      "device": "06DE",
+      "inf": "nv4_dispi.inf",
+      "install": "Section006",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2050",
+      "token": "NVIDIA_DEV.06DE.091E.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06DF": {
+      "device": "06DF",
+      "inf": "nv4_dispi.inf",
+      "install": "Section006",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2070-Q",
+      "token": "NVIDIA_DEV.06DF"
+    },
+    "PCI\\VEN_10DE&DEV_06DF&SUBSYS_084D10DE": {
+      "device": "06DF",
+      "inf": "nv4_dispi.inf",
+      "install": "Section006",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2070-Q",
+      "token": "NVIDIA_DEV.06DF.084D.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_06DF&SUBSYS_087F10DE": {
+      "device": "06DF",
+      "inf": "nv4_dispi.inf",
+      "install": "Section006",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2070-Q",
+      "token": "NVIDIA_DEV.06DF.087F.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_0DC0": {
+      "device": "0DC0",
+      "inf": "nv4_dispi.inf",
+      "install": "Section001",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 440",
+      "token": "NVIDIA_DEV.0DC0"
+    },
+    "PCI\\VEN_10DE&DEV_0DC4": {
+      "device": "0DC4",
+      "inf": "nv4_dispi.inf",
+      "install": "Section001",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTS 450",
+      "token": "NVIDIA_DEV.0DC4"
+    },
+    "PCI\\VEN_10DE&DEV_0DC5": {
+      "device": "0DC5",
+      "inf": "nv4_dispi.inf",
+      "install": "Section001",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTS 450",
+      "token": "NVIDIA_DEV.0DC5"
+    },
+    "PCI\\VEN_10DE&DEV_0DC6": {
+      "device": "0DC6",
+      "inf": "nv4_dispi.inf",
+      "install": "Section001",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTS 450",
+      "token": "NVIDIA_DEV.0DC6"
+    },
+    "PCI\\VEN_10DE&DEV_0DD8": {
+      "device": "0DD8",
+      "inf": "nv4_dispi.inf",
+      "install": "Section005",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 2000",
+      "token": "NVIDIA_DEV.0DD8"
+    },
+    "PCI\\VEN_10DE&DEV_0DD8&SUBSYS_091410DE": {
+      "device": "0DD8",
+      "inf": "nv4_dispi.inf",
+      "install": "Section005",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 2000D",
+      "token": "NVIDIA_DEV.0DD8.0914.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_0DE0": {
+      "device": "0DE0",
+      "inf": "nv4_dispi.inf",
+      "install": "Section001",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 440",
+      "token": "NVIDIA_DEV.0DE0"
+    },
+    "PCI\\VEN_10DE&DEV_0DE1": {
+      "device": "0DE1",
+      "inf": "nv4_dispi.inf",
+      "install": "Section001",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 430",
+      "token": "NVIDIA_DEV.0DE1"
+    },
+    "PCI\\VEN_10DE&DEV_0DE2": {
+      "device": "0DE2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 420",
+      "token": "NVIDIA_DEV.0DE2"
+    },
+    "PCI\\VEN_10DE&DEV_0DE4": {
+      "device": "0DE4",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 520",
+      "token": "NVIDIA_DEV.0DE4"
+    },
+    "PCI\\VEN_10DE&DEV_0DE5": {
+      "device": "0DE5",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 530",
+      "token": "NVIDIA_DEV.0DE5"
+    },
+    "PCI\\VEN_10DE&DEV_0DE7": {
+      "device": "0DE7",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 610",
+      "token": "NVIDIA_DEV.0DE7"
+    },
+    "PCI\\VEN_10DE&DEV_0DF8": {
+      "device": "0DF8",
+      "inf": "nv4_dispi.inf",
+      "install": "Section005",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 600",
+      "token": "NVIDIA_DEV.0DF8"
+    },
+    "PCI\\VEN_10DE&DEV_0DF9": {
+      "device": "0DF9",
+      "inf": "nv4_dispi.inf",
+      "install": "Section005",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 500M",
+      "token": "NVIDIA_DEV.0DF9"
+    },
+    "PCI\\VEN_10DE&DEV_0DFA": {
+      "device": "0DFA",
+      "inf": "nv4_dispi.inf",
+      "install": "Section005",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 1000M",
+      "token": "NVIDIA_DEV.0DFA"
+    },
+    "PCI\\VEN_10DE&DEV_0E22": {
+      "device": "0E22",
+      "inf": "nv4_dispi.inf",
+      "install": "Section001",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 460",
+      "token": "NVIDIA_DEV.0E22"
+    },
+    "PCI\\VEN_10DE&DEV_0E23": {
+      "device": "0E23",
+      "inf": "nv4_dispi.inf",
+      "install": "Section001",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 460 SE",
+      "token": "NVIDIA_DEV.0E23"
+    },
+    "PCI\\VEN_10DE&DEV_0E24": {
+      "device": "0E24",
+      "inf": "nv4_dispi.inf",
+      "install": "Section001",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 460",
+      "token": "NVIDIA_DEV.0E24"
+    },
+    "PCI\\VEN_10DE&DEV_0E3A": {
+      "device": "0E3A",
+      "inf": "nv4_dispi.inf",
+      "install": "Section005",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 3000M",
+      "token": "NVIDIA_DEV.0E3A"
+    },
+    "PCI\\VEN_10DE&DEV_0E3B": {
+      "device": "0E3B",
+      "inf": "nv4_dispi.inf",
+      "install": "Section005",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 4000M",
+      "token": "NVIDIA_DEV.0E3B"
+    },
+    "PCI\\VEN_10DE&DEV_0F00": {
+      "device": "0F00",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 630",
+      "token": "NVIDIA_DEV.0F00"
+    },
+    "PCI\\VEN_10DE&DEV_0F01": {
+      "device": "0F01",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 620",
+      "token": "NVIDIA_DEV.0F01"
+    },
+    "PCI\\VEN_10DE&DEV_0F02": {
+      "device": "0F02",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 730",
+      "token": "NVIDIA_DEV.0F02"
+    },
+    "PCI\\VEN_10DE&DEV_0F03": {
+      "device": "0F03",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 610",
+      "token": "NVIDIA_DEV.0F03"
+    },
+    "PCI\\VEN_10DE&DEV_0FC0": {
+      "device": "0FC0",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 640",
+      "token": "NVIDIA_DEV.0FC0"
+    },
+    "PCI\\VEN_10DE&DEV_0FC1": {
+      "device": "0FC1",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 640",
+      "token": "NVIDIA_DEV.0FC1"
+    },
+    "PCI\\VEN_10DE&DEV_0FC2": {
+      "device": "0FC2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 630",
+      "token": "NVIDIA_DEV.0FC2"
+    },
+    "PCI\\VEN_10DE&DEV_0FC6": {
+      "device": "0FC6",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 650",
+      "token": "NVIDIA_DEV.0FC6"
+    },
+    "PCI\\VEN_10DE&DEV_0FC8": {
+      "device": "0FC8",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 740",
+      "token": "NVIDIA_DEV.0FC8"
+    },
+    "PCI\\VEN_10DE&DEV_0FC9": {
+      "device": "0FC9",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 730",
+      "token": "NVIDIA_DEV.0FC9"
+    },
+    "PCI\\VEN_10DE&DEV_0FEF": {
+      "device": "0FEF",
+      "inf": "nv4_dispi.inf",
+      "install": "Section010",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GRID K340",
+      "token": "NVIDIA_DEV.0FEF"
+    },
+    "PCI\\VEN_10DE&DEV_0FF2": {
+      "device": "0FF2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section011",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GRID K1",
+      "token": "NVIDIA_DEV.0FF2"
+    },
+    "PCI\\VEN_10DE&DEV_0FF3": {
+      "device": "0FF3",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K420",
+      "token": "NVIDIA_DEV.0FF3"
+    },
+    "PCI\\VEN_10DE&DEV_0FF9": {
+      "device": "0FF9",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K2000D",
+      "token": "NVIDIA_DEV.0FF9"
+    },
+    "PCI\\VEN_10DE&DEV_0FFA": {
+      "device": "0FFA",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K600",
+      "token": "NVIDIA_DEV.0FFA"
+    },
+    "PCI\\VEN_10DE&DEV_0FFD": {
+      "device": "0FFD",
+      "inf": "nv4_dispi.inf",
+      "install": "Section009",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA NVS 510",
+      "token": "NVIDIA_DEV.0FFD"
+    },
+    "PCI\\VEN_10DE&DEV_0FFE": {
+      "device": "0FFE",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K2000",
+      "token": "NVIDIA_DEV.0FFE"
+    },
+    "PCI\\VEN_10DE&DEV_0FFF": {
+      "device": "0FFF",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 410",
+      "token": "NVIDIA_DEV.0FFF"
+    },
+    "PCI\\VEN_10DE&DEV_0FFF&SUBSYS_094A10DE": {
+      "device": "0FFF",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 410",
+      "token": "NVIDIA_DEV.0FFF.094A.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_1004": {
+      "device": "1004",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 780",
+      "token": "NVIDIA_DEV.1004"
+    },
+    "PCI\\VEN_10DE&DEV_1005": {
+      "device": "1005",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX TITAN",
+      "token": "NVIDIA_DEV.1005"
+    },
+    "PCI\\VEN_10DE&DEV_1007": {
+      "device": "1007",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 780",
+      "token": "NVIDIA_DEV.1007"
+    },
+    "PCI\\VEN_10DE&DEV_1008": {
+      "device": "1008",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 780 Ti",
+      "token": "NVIDIA_DEV.1008"
+    },
+    "PCI\\VEN_10DE&DEV_100A": {
+      "device": "100A",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 780 Ti",
+      "token": "NVIDIA_DEV.100A"
+    },
+    "PCI\\VEN_10DE&DEV_100C": {
+      "device": "100C",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX TITAN Black",
+      "token": "NVIDIA_DEV.100C"
+    },
+    "PCI\\VEN_10DE&DEV_103A": {
+      "device": "103A",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K6000",
+      "token": "NVIDIA_DEV.103A"
+    },
+    "PCI\\VEN_10DE&DEV_103C": {
+      "device": "103C",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K5200",
+      "token": "NVIDIA_DEV.103C"
+    },
+    "PCI\\VEN_10DE&DEV_1040": {
+      "device": "1040",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 520",
+      "token": "NVIDIA_DEV.1040"
+    },
+    "PCI\\VEN_10DE&DEV_1042": {
+      "device": "1042",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce 510",
+      "token": "NVIDIA_DEV.1042"
+    },
+    "PCI\\VEN_10DE&DEV_1048": {
+      "device": "1048",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce 605",
+      "token": "NVIDIA_DEV.1048"
+    },
+    "PCI\\VEN_10DE&DEV_1049": {
+      "device": "1049",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 620",
+      "token": "NVIDIA_DEV.1049"
+    },
+    "PCI\\VEN_10DE&DEV_104A": {
+      "device": "104A",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 610",
+      "token": "NVIDIA_DEV.104A"
+    },
+    "PCI\\VEN_10DE&DEV_104B": {
+      "device": "104B",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 625 (OEM)",
+      "token": "NVIDIA_DEV.104B"
+    },
+    "PCI\\VEN_10DE&DEV_104C": {
+      "device": "104C",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 705",
+      "token": "NVIDIA_DEV.104C"
+    },
+    "PCI\\VEN_10DE&DEV_107C": {
+      "device": "107C",
+      "inf": "nv4_dispi.inf",
+      "install": "Section007",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA NVS 315",
+      "token": "NVIDIA_DEV.107C"
+    },
+    "PCI\\VEN_10DE&DEV_107D": {
+      "device": "107D",
+      "inf": "nv4_dispi.inf",
+      "install": "Section007",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA NVS 310",
+      "token": "NVIDIA_DEV.107D"
+    },
+    "PCI\\VEN_10DE&DEV_1080": {
+      "device": "1080",
+      "inf": "nv4_dispi.inf",
+      "install": "Section015",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 580",
+      "token": "NVIDIA_DEV.1080"
+    },
+    "PCI\\VEN_10DE&DEV_1081": {
+      "device": "1081",
+      "inf": "nv4_dispi.inf",
+      "install": "Section015",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 570",
+      "token": "NVIDIA_DEV.1081"
+    },
+    "PCI\\VEN_10DE&DEV_1082": {
+      "device": "1082",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 560 Ti",
+      "token": "NVIDIA_DEV.1082"
+    },
+    "PCI\\VEN_10DE&DEV_1084": {
+      "device": "1084",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 560",
+      "token": "NVIDIA_DEV.1084"
+    },
+    "PCI\\VEN_10DE&DEV_1086": {
+      "device": "1086",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 570",
+      "token": "NVIDIA_DEV.1086"
+    },
+    "PCI\\VEN_10DE&DEV_1087": {
+      "device": "1087",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 560 Ti",
+      "token": "NVIDIA_DEV.1087"
+    },
+    "PCI\\VEN_10DE&DEV_1088": {
+      "device": "1088",
+      "inf": "nv4_dispi.inf",
+      "install": "Section016",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 590",
+      "token": "NVIDIA_DEV.1088"
+    },
+    "PCI\\VEN_10DE&DEV_1089": {
+      "device": "1089",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 580",
+      "token": "NVIDIA_DEV.1089"
+    },
+    "PCI\\VEN_10DE&DEV_108B": {
+      "device": "108B",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 580",
+      "token": "NVIDIA_DEV.108B"
+    },
+    "PCI\\VEN_10DE&DEV_1091": {
+      "device": "1091",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2090",
+      "token": "NVIDIA_DEV.1091"
+    },
+    "PCI\\VEN_10DE&DEV_1091&SUBSYS_088710DE": {
+      "device": "1091",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2090",
+      "token": "NVIDIA_DEV.1091.0887.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_1091&SUBSYS_088E10DE": {
+      "device": "1091",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla X2090",
+      "token": "NVIDIA_DEV.1091.088E.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_1091&SUBSYS_089110DE": {
+      "device": "1091",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla X2090",
+      "token": "NVIDIA_DEV.1091.0891.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_1094": {
+      "device": "1094",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2075",
+      "token": "NVIDIA_DEV.1094"
+    },
+    "PCI\\VEN_10DE&DEV_1094&SUBSYS_088810DE": {
+      "device": "1094",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla M2075",
+      "token": "NVIDIA_DEV.1094.0888.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_1096": {
+      "device": "1096",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla C2075",
+      "token": "NVIDIA_DEV.1096"
+    },
+    "PCI\\VEN_10DE&DEV_1096&SUBSYS_091010DE": {
+      "device": "1096",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla C2075",
+      "token": "NVIDIA_DEV.1096.0910.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_1096&SUBSYS_091110DE": {
+      "device": "1096",
+      "inf": "nv4_dispi.inf",
+      "install": "Section003",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla C2050",
+      "token": "NVIDIA_DEV.1096.0911.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_109B": {
+      "device": "109B",
+      "inf": "nv4_dispi.inf",
+      "install": "Section004",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 7000",
+      "token": "NVIDIA_DEV.109B"
+    },
+    "PCI\\VEN_10DE&DEV_109B&SUBSYS_091810DE": {
+      "device": "109B",
+      "inf": "nv4_dispi.inf",
+      "install": "Section004",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro 7000",
+      "token": "NVIDIA_DEV.109B.0918.10DE"
+    },
+    "PCI\\VEN_10DE&DEV_1180": {
+      "device": "1180",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 680",
+      "token": "NVIDIA_DEV.1180"
+    },
+    "PCI\\VEN_10DE&DEV_1183": {
+      "device": "1183",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 660 Ti",
+      "token": "NVIDIA_DEV.1183"
+    },
+    "PCI\\VEN_10DE&DEV_1184": {
+      "device": "1184",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 770",
+      "token": "NVIDIA_DEV.1184"
+    },
+    "PCI\\VEN_10DE&DEV_1185": {
+      "device": "1185",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 660",
+      "token": "NVIDIA_DEV.1185"
+    },
+    "PCI\\VEN_10DE&DEV_1187": {
+      "device": "1187",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 760",
+      "token": "NVIDIA_DEV.1187"
+    },
+    "PCI\\VEN_10DE&DEV_1189": {
+      "device": "1189",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 670",
+      "token": "NVIDIA_DEV.1189"
+    },
+    "PCI\\VEN_10DE&DEV_118A": {
+      "device": "118A",
+      "inf": "nv4_dispi.inf",
+      "install": "Section010",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GRID K520",
+      "token": "NVIDIA_DEV.118A"
+    },
+    "PCI\\VEN_10DE&DEV_118E": {
+      "device": "118E",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 760 (192-bit)",
+      "token": "NVIDIA_DEV.118E"
+    },
+    "PCI\\VEN_10DE&DEV_118F": {
+      "device": "118F",
+      "inf": "nv4_dispi.inf",
+      "install": "Section013",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla K10",
+      "token": "NVIDIA_DEV.118F"
+    },
+    "PCI\\VEN_10DE&DEV_1193": {
+      "device": "1193",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 760 Ti OEM",
+      "token": "NVIDIA_DEV.1193"
+    },
+    "PCI\\VEN_10DE&DEV_1194": {
+      "device": "1194",
+      "inf": "nv4_dispi.inf",
+      "install": "Section013",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Tesla K8",
+      "token": "NVIDIA_DEV.1194"
+    },
+    "PCI\\VEN_10DE&DEV_1195": {
+      "device": "1195",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 660",
+      "token": "NVIDIA_DEV.1195"
+    },
+    "PCI\\VEN_10DE&DEV_11B4": {
+      "device": "11B4",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K4200",
+      "token": "NVIDIA_DEV.11B4"
+    },
+    "PCI\\VEN_10DE&DEV_11B6": {
+      "device": "11B6",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K3100M",
+      "token": "NVIDIA_DEV.11B6"
+    },
+    "PCI\\VEN_10DE&DEV_11BA": {
+      "device": "11BA",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K5000",
+      "token": "NVIDIA_DEV.11BA"
+    },
+    "PCI\\VEN_10DE&DEV_11BC": {
+      "device": "11BC",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K5000M",
+      "token": "NVIDIA_DEV.11BC"
+    },
+    "PCI\\VEN_10DE&DEV_11BD": {
+      "device": "11BD",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K4000M",
+      "token": "NVIDIA_DEV.11BD"
+    },
+    "PCI\\VEN_10DE&DEV_11BE": {
+      "device": "11BE",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K3000M",
+      "token": "NVIDIA_DEV.11BE"
+    },
+    "PCI\\VEN_10DE&DEV_11BF": {
+      "device": "11BF",
+      "inf": "nv4_dispi.inf",
+      "install": "Section011",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GRID K2",
+      "token": "NVIDIA_DEV.11BF"
+    },
+    "PCI\\VEN_10DE&DEV_11C0": {
+      "device": "11C0",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 660",
+      "token": "NVIDIA_DEV.11C0"
+    },
+    "PCI\\VEN_10DE&DEV_11C2": {
+      "device": "11C2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 650 Ti BOOST",
+      "token": "NVIDIA_DEV.11C2"
+    },
+    "PCI\\VEN_10DE&DEV_11C3": {
+      "device": "11C3",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 650 Ti",
+      "token": "NVIDIA_DEV.11C3"
+    },
+    "PCI\\VEN_10DE&DEV_11C4": {
+      "device": "11C4",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 645",
+      "token": "NVIDIA_DEV.11C4"
+    },
+    "PCI\\VEN_10DE&DEV_11C5": {
+      "device": "11C5",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 740",
+      "token": "NVIDIA_DEV.11C5"
+    },
+    "PCI\\VEN_10DE&DEV_11C6": {
+      "device": "11C6",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 650 Ti",
+      "token": "NVIDIA_DEV.11C6"
+    },
+    "PCI\\VEN_10DE&DEV_11C8": {
+      "device": "11C8",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 650",
+      "token": "NVIDIA_DEV.11C8"
+    },
+    "PCI\\VEN_10DE&DEV_11CB": {
+      "device": "11CB",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 740",
+      "token": "NVIDIA_DEV.11CB"
+    },
+    "PCI\\VEN_10DE&DEV_11FA": {
+      "device": "11FA",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K4000",
+      "token": "NVIDIA_DEV.11FA"
+    },
+    "PCI\\VEN_10DE&DEV_11FC": {
+      "device": "11FC",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K2100M",
+      "token": "NVIDIA_DEV.11FC"
+    },
+    "PCI\\VEN_10DE&DEV_1200": {
+      "device": "1200",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 560 Ti",
+      "token": "NVIDIA_DEV.1200"
+    },
+    "PCI\\VEN_10DE&DEV_1201": {
+      "device": "1201",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 560",
+      "token": "NVIDIA_DEV.1201"
+    },
+    "PCI\\VEN_10DE&DEV_1205": {
+      "device": "1205",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 460 v2",
+      "token": "NVIDIA_DEV.1205"
+    },
+    "PCI\\VEN_10DE&DEV_1206": {
+      "device": "1206",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce  GTX 555",
+      "token": "NVIDIA_DEV.1206"
+    },
+    "PCI\\VEN_10DE&DEV_1207": {
+      "device": "1207",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 645",
+      "token": "NVIDIA_DEV.1207"
+    },
+    "PCI\\VEN_10DE&DEV_1208": {
+      "device": "1208",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 560 SE",
+      "token": "NVIDIA_DEV.1208"
+    },
+    "PCI\\VEN_10DE&DEV_1241": {
+      "device": "1241",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 545",
+      "token": "NVIDIA_DEV.1241"
+    },
+    "PCI\\VEN_10DE&DEV_1243": {
+      "device": "1243",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 545",
+      "token": "NVIDIA_DEV.1243"
+    },
+    "PCI\\VEN_10DE&DEV_1244": {
+      "device": "1244",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 550 Ti",
+      "token": "NVIDIA_DEV.1244"
+    },
+    "PCI\\VEN_10DE&DEV_1245": {
+      "device": "1245",
+      "inf": "nv4_dispi.inf",
+      "install": "Section001",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTS 450",
+      "token": "NVIDIA_DEV.1245"
+    },
+    "PCI\\VEN_10DE&DEV_1249": {
+      "device": "1249",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTS 450",
+      "token": "NVIDIA_DEV.1249"
+    },
+    "PCI\\VEN_10DE&DEV_124B": {
+      "device": "124B",
+      "inf": "nv4_dispi.inf",
+      "install": "Section002",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 640",
+      "token": "NVIDIA_DEV.124B"
+    },
+    "PCI\\VEN_10DE&DEV_1280": {
+      "device": "1280",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 635",
+      "token": "NVIDIA_DEV.1280"
+    },
+    "PCI\\VEN_10DE&DEV_1281": {
+      "device": "1281",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 710",
+      "token": "NVIDIA_DEV.1281"
+    },
+    "PCI\\VEN_10DE&DEV_1282": {
+      "device": "1282",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 640",
+      "token": "NVIDIA_DEV.1282"
+    },
+    "PCI\\VEN_10DE&DEV_1284": {
+      "device": "1284",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 630",
+      "token": "NVIDIA_DEV.1284"
+    },
+    "PCI\\VEN_10DE&DEV_1286": {
+      "device": "1286",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 720",
+      "token": "NVIDIA_DEV.1286"
+    },
+    "PCI\\VEN_10DE&DEV_1287": {
+      "device": "1287",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 730",
+      "token": "NVIDIA_DEV.1287"
+    },
+    "PCI\\VEN_10DE&DEV_1288": {
+      "device": "1288",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 720",
+      "token": "NVIDIA_DEV.1288"
+    },
+    "PCI\\VEN_10DE&DEV_1289": {
+      "device": "1289",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 710",
+      "token": "NVIDIA_DEV.1289"
+    },
+    "PCI\\VEN_10DE&DEV_128B": {
+      "device": "128B",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 710",
+      "token": "NVIDIA_DEV.128B"
+    },
+    "PCI\\VEN_10DE&DEV_12B9": {
+      "device": "12B9",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA Quadro K610M",
+      "token": "NVIDIA_DEV.12B9"
+    },
+    "PCI\\VEN_10DE&DEV_134E": {
+      "device": "134E",
+      "inf": "nv4_dispi.inf",
+      "install": "Section014",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce 930MX",
+      "token": "NVIDIA_DEV.134E"
+    },
+    "PCI\\VEN_10DE&DEV_1380": {
+      "device": "1380",
+      "inf": "nv4_dispi.inf",
+      "install": "Section018",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 750 Ti",
+      "token": "XPP_GPU_0"
+    },
+    "PCI\\VEN_10DE&DEV_1381": {
+      "device": "1381",
+      "inf": "nv4_dispi.inf",
+      "install": "Section018",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 750",
+      "token": "XPP_GPU_1"
+    },
+    "PCI\\VEN_10DE&DEV_1382": {
+      "device": "1382",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 745",
+      "token": "XPP_GPU_2"
+    },
+    "PCI\\VEN_10DE&DEV_139D": {
+      "device": "139D",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 750 Ti",
+      "token": "XPP_GPU_3"
+    },
+    "PCI\\VEN_10DE&DEV_13B9": {
+      "device": "13B9",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVS 810",
+      "token": "XPP_GPU_4"
+    },
+    "PCI\\VEN_10DE&DEV_13BA": {
+      "device": "13BA",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro K2200",
+      "token": "XPP_GPU_5"
+    },
+    "PCI\\VEN_10DE&DEV_13BB": {
+      "device": "13BB",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro K620",
+      "token": "XPP_GPU_6"
+    },
+    "PCI\\VEN_10DE&DEV_13BC": {
+      "device": "13BC",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro K1200",
+      "token": "XPP_GPU_7"
+    },
+    "PCI\\VEN_10DE&DEV_13C0": {
+      "device": "13C0",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 980",
+      "token": "XPP_GPU_8"
+    },
+    "PCI\\VEN_10DE&DEV_13C2": {
+      "device": "13C2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 970",
+      "token": "XPP_GPU_9"
+    },
+    "PCI\\VEN_10DE&DEV_13D8&SUBSYS_11981462": {
+      "device": "13D8",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 960",
+      "token": "XPP_GPU_52"
+    },
+    "PCI\\VEN_10DE&DEV_13D8&SUBSYS_11991462": {
+      "device": "13D8",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 960",
+      "token": "XPP_GPU_53"
+    },
+    "PCI\\VEN_10DE&DEV_13D8&SUBSYS_B28219DA": {
+      "device": "13D8",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 960",
+      "token": "XPP_GPU_54"
+    },
+    "PCI\\VEN_10DE&DEV_13D8&SUBSYS_B28419DA": {
+      "device": "13D8",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 960",
+      "token": "XPP_GPU_55"
+    },
+    "PCI\\VEN_10DE&DEV_13D8&SUBSYS_B28619DA": {
+      "device": "13D8",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 960",
+      "token": "XPP_GPU_56"
+    },
+    "PCI\\VEN_10DE&DEV_13F0": {
+      "device": "13F0",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro M5000",
+      "token": "XPP_GPU_10"
+    },
+    "PCI\\VEN_10DE&DEV_13F1": {
+      "device": "13F1",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro M4000",
+      "token": "XPP_GPU_11"
+    },
+    "PCI\\VEN_10DE&DEV_1401": {
+      "device": "1401",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 960",
+      "token": "XPP_GPU_12"
+    },
+    "PCI\\VEN_10DE&DEV_1402": {
+      "device": "1402",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 950",
+      "token": "XPP_GPU_13"
+    },
+    "PCI\\VEN_10DE&DEV_1406": {
+      "device": "1406",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 960",
+      "token": "XPP_GPU_14"
+    },
+    "PCI\\VEN_10DE&DEV_1407": {
+      "device": "1407",
+      "inf": "nv4_dispi.inf",
+      "install": "Section008",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 750",
+      "token": "XPP_GPU_15"
+    },
+    "PCI\\VEN_10DE&DEV_1427&SUBSYS_D0031458": {
+      "device": "1427",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 950",
+      "token": "XPP_GPU_57"
+    },
+    "PCI\\VEN_10DE&DEV_1430": {
+      "device": "1430",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro M2000",
+      "token": "XPP_GPU_16"
+    },
+    "PCI\\VEN_10DE&DEV_17C2": {
+      "device": "17C2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX TITAN X",
+      "token": "XPP_GPU_17"
+    },
+    "PCI\\VEN_10DE&DEV_17C8": {
+      "device": "17C8",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 980 Ti",
+      "token": "XPP_GPU_18"
+    },
+    "PCI\\VEN_10DE&DEV_17F0": {
+      "device": "17F0",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro M6000",
+      "token": "XPP_GPU_19"
+    },
+    "PCI\\VEN_10DE&DEV_17F1": {
+      "device": "17F1",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro M6000 24GB",
+      "token": "XPP_GPU_20"
+    },
+    "PCI\\VEN_10DE&DEV_1B00": {
+      "device": "1B00",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA TITAN X (Pascal)",
+      "token": "XPP_GPU_22"
+    },
+    "PCI\\VEN_10DE&DEV_1B02": {
+      "device": "1B02",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA TITAN Xp",
+      "token": "XPP_GPU_23"
+    },
+    "PCI\\VEN_10DE&DEV_1B06": {
+      "device": "1B06",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1080 Ti",
+      "token": "XPP_GPU_24"
+    },
+    "PCI\\VEN_10DE&DEV_1B30": {
+      "device": "1B30",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro P6000",
+      "token": "XPP_GPU_25"
+    },
+    "PCI\\VEN_10DE&DEV_1B80": {
+      "device": "1B80",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1080",
+      "token": "XPP_GPU_26"
+    },
+    "PCI\\VEN_10DE&DEV_1B81": {
+      "device": "1B81",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1070",
+      "token": "XPP_GPU_27"
+    },
+    "PCI\\VEN_10DE&DEV_1B82": {
+      "device": "1B82",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1070 Ti",
+      "token": "XPP_GPU_28"
+    },
+    "PCI\\VEN_10DE&DEV_1B83": {
+      "device": "1B83",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1060 6GB",
+      "token": "XPP_GPU_29"
+    },
+    "PCI\\VEN_10DE&DEV_1B84": {
+      "device": "1B84",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1060 3GB",
+      "token": "XPP_GPU_30"
+    },
+    "PCI\\VEN_10DE&DEV_1BB0": {
+      "device": "1BB0",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro P5000",
+      "token": "XPP_GPU_31"
+    },
+    "PCI\\VEN_10DE&DEV_1BB1": {
+      "device": "1BB1",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro P4000",
+      "token": "XPP_GPU_32"
+    },
+    "PCI\\VEN_10DE&DEV_1C02": {
+      "device": "1C02",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1060 3GB",
+      "token": "XPP_GPU_33"
+    },
+    "PCI\\VEN_10DE&DEV_1C03": {
+      "device": "1C03",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1060 6GB",
+      "token": "XPP_GPU_34"
+    },
+    "PCI\\VEN_10DE&DEV_1C04": {
+      "device": "1C04",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1060 5GB",
+      "token": "XPP_GPU_35"
+    },
+    "PCI\\VEN_10DE&DEV_1C06": {
+      "device": "1C06",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1060 6GB",
+      "token": "XPP_GPU_36"
+    },
+    "PCI\\VEN_10DE&DEV_1C30": {
+      "device": "1C30",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro P2000",
+      "token": "XPP_GPU_37"
+    },
+    "PCI\\VEN_10DE&DEV_1C31": {
+      "device": "1C31",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro P2200",
+      "token": "XPP_GPU_38"
+    },
+    "PCI\\VEN_10DE&DEV_1C81": {
+      "device": "1C81",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1050",
+      "token": "XPP_GPU_39"
+    },
+    "PCI\\VEN_10DE&DEV_1C82": {
+      "device": "1C82",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1050 Ti",
+      "token": "XPP_GPU_40"
+    },
+    "PCI\\VEN_10DE&DEV_1C83": {
+      "device": "1C83",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GTX 1050",
+      "token": "XPP_GPU_41"
+    },
+    "PCI\\VEN_10DE&DEV_1CB1": {
+      "device": "1CB1",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro P1000",
+      "token": "XPP_GPU_42"
+    },
+    "PCI\\VEN_10DE&DEV_1CB2": {
+      "device": "1CB2",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro P600",
+      "token": "XPP_GPU_43"
+    },
+    "PCI\\VEN_10DE&DEV_1CB3": {
+      "device": "1CB3",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro P400",
+      "token": "XPP_GPU_44"
+    },
+    "PCI\\VEN_10DE&DEV_1CB6": {
+      "device": "1CB6",
+      "inf": "nv4_dispi.inf",
+      "install": "Section012",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "Quadro P620",
+      "token": "XPP_GPU_45"
+    },
+    "PCI\\VEN_10DE&DEV_1D01": {
+      "device": "1D01",
+      "inf": "nv4_dispi.inf",
+      "install": "Section021",
+      "model_section": "NVIDIA_Devices.NTamd64.5.1",
+      "name": "NVIDIA GeForce GT 1030",
+      "token": "XPP_GPU_58"
+    }
+  },
+  "reference": "382.69-2026-11-09 x86",
+  "revision": "E32",
+  "stage": "desktop"
+}

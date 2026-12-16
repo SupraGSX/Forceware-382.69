@@ -1,0 +1,33 @@
+{
+  "images": {
+    "AMD64": {
+      "binding_rva": "0x155200",
+      "cases_per_base": 864,
+      "response_sha256": "a9ccc6bbd27caf8a0e661dc2f702a51df58bc26387d4d89431dc98c29bbf03b3",
+      "sha256": "a2f6f75c4d8d3c50b50553c0e5bbba01ff1ed2bc25c7a68feddbf080099f25ce"
+    },
+    "November-x86": {
+      "binding_rva": "0x13d4c0",
+      "cases_per_base": 864,
+      "response_sha256": "a9ccc6bbd27caf8a0e661dc2f702a51df58bc26387d4d89431dc98c29bbf03b3",
+      "sha256": "39e8457527090affc1ac9f169718718d0d354b29c7ee484f4554113bb35d1d3e"
+    },
+    "WOW64": {
+      "binding_rva": "0x13d480",
+      "cases_per_base": 864,
+      "response_sha256": "a9ccc6bbd27caf8a0e661dc2f702a51df58bc26387d4d89431dc98c29bbf03b3",
+      "sha256": "1c726a1fda0f154efd794a13c4d86fe451efa35130eda7c922b037a67188c714"
+    }
+  },
+  "load_addresses": [
+    "preferred",
+    "relocated"
+  ],
+  "provider": "controlled",
+  "versions": [
+    1,
+    2,
+    3
+  ],
+  "via": "single output mask"
+}

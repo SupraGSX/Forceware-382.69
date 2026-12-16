@@ -1,0 +1,126 @@
+{
+  "classes": {
+    "TopologyViewerEx": "D474EBC0-2851-4389-893D-030D2B6BCED1",
+    "TopologyViewerVista": "54CEE07E-E1C8-45DB-B550-417E75C4CA58"
+  },
+  "delay_import": {
+    "call": "0x124269",
+    "class_name": "TopologyViewerVista",
+    "handler": "0x124550",
+    "iat": "0x4cc930",
+    "library": "COMCTL32.dll",
+    "ordinal": 345
+  },
+  "load_addresses": [
+    "preferred",
+    "relocated"
+  ],
+  "rebuilt": {
+    "nvDispS.dll": "88ee95c42a5c9e6028103b6a5d45980b6cfdb7db6f3db80949252fd95b67c9f7",
+    "nvWsS.dll": "df20667f1654b48a697eb7f637fdd2e69c3e6cfa0aa6bc17775ce0e1be052905",
+    "tests": [
+      {
+        "nt": "5.1.2600",
+        "option_consulted": false,
+        "secondary_option": 0,
+        "selected": "TopologyViewerEx"
+      },
+      {
+        "nt": "5.1.2600",
+        "option_consulted": false,
+        "secondary_option": 1,
+        "selected": "TopologyViewerEx"
+      },
+      {
+        "nt": "5.2.3790",
+        "option_consulted": false,
+        "secondary_option": 0,
+        "selected": "TopologyViewerEx"
+      },
+      {
+        "nt": "5.2.3790",
+        "option_consulted": false,
+        "secondary_option": 1,
+        "selected": "TopologyViewerEx"
+      },
+      {
+        "nt": "6.0.6000",
+        "option_consulted": true,
+        "secondary_option": 0,
+        "selected": "TopologyViewerEx"
+      },
+      {
+        "nt": "6.0.6000",
+        "option_consulted": true,
+        "secondary_option": 1,
+        "selected": "TopologyViewerVista"
+      },
+      {
+        "nt": "6.1.7601",
+        "option_consulted": true,
+        "secondary_option": 0,
+        "selected": "TopologyViewerEx"
+      },
+      {
+        "nt": "6.1.7601",
+        "option_consulted": true,
+        "secondary_option": 1,
+        "selected": "TopologyViewerVista"
+      }
+    ]
+  },
+  "stock": {
+    "nvDispS.dll": "1d84611360532a1e690eb7220bceb7ff34d27f209ade964e85ee740a677a0a17",
+    "nvWsS.dll": "15250fbc40607d531bac5c513535043193a122993f371dd46927b7ebec2bd507",
+    "tests": [
+      {
+        "nt": "5.1.2600",
+        "option_consulted": false,
+        "secondary_option": 0,
+        "selected": "TopologyViewerEx"
+      },
+      {
+        "nt": "5.1.2600",
+        "option_consulted": false,
+        "secondary_option": 1,
+        "selected": "TopologyViewerEx"
+      },
+      {
+        "nt": "5.2.3790",
+        "option_consulted": false,
+        "secondary_option": 0,
+        "selected": "TopologyViewerEx"
+      },
+      {
+        "nt": "5.2.3790",
+        "option_consulted": false,
+        "secondary_option": 1,
+        "selected": "TopologyViewerEx"
+      },
+      {
+        "nt": "6.0.6000",
+        "option_consulted": true,
+        "secondary_option": 0,
+        "selected": "TopologyViewerEx"
+      },
+      {
+        "nt": "6.0.6000",
+        "option_consulted": true,
+        "secondary_option": 1,
+        "selected": "TopologyViewerVista"
+      },
+      {
+        "nt": "6.1.7601",
+        "option_consulted": true,
+        "secondary_option": 0,
+        "selected": "TopologyViewerEx"
+      },
+      {
+        "nt": "6.1.7601",
+        "option_consulted": true,
+        "secondary_option": 1,
+        "selected": "TopologyViewerVista"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "nv4_disp.dll": [
+    {
+      "name": ".XPDP",
+      "rva": "0x346600",
+      "sha256": "6191f9f849f3a72e7f3dd1d59986cd6fafc239515156236ca2faac1f221a6c23",
+      "size": 2688
+    }
+  ],
+  "nvDispS.dll": [
+    {
+      "name": ".xp83",
+      "rva": "0x8c3000",
+      "sha256": "f2d56f45545200e0c096f837db28740c779a643fa32beef833da104c94f87225",
+      "size": 205312
+    }
+  ],
+  "nvWsS.dll": [],
+  "nvapi.dll": [
+    {
+      "name": ".v419",
+      "rva": "0x351000",
+      "sha256": "e8488f8fda05e6243b057617c5da0252ba0b65179e643f4e030d4402a1878f54",
+      "size": 1024
+    },
+    {
+      "name": ".tgp551",
+      "rva": "0x352000",
+      "sha256": "c0a42d91368b1a0b21ab3e04dc2eeac6784b2a241961da753dff1398d7c3c983",
+      "size": 512
+    },
+    {
+      "name": ".volt579",
+      "rva": "0x353000",
+      "sha256": "97604b3e22f81fb982ea5c5a3b93a80fd3efa20a765e268c471f9cdf43ff4ed2",
+      "size": 512
+    }
+  ],
+  "nvcpl.dll": [],
+  "nvcuda32.dll": [],
+  "nvoglnt.dll": [
+    {
+      "name": ".fwscope",
+      "rva": "0x10d5000",
+      "sha256": "ded9a8cefa9b7efabb03c079b34602cb3cd8ac91a0e6f6ed623b3b74f7c6cfb2",
+      "size": 602112
+    }
+  ],
+  "nvopencl32.dll": []
+}

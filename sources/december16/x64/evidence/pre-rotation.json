@@ -1,0 +1,23 @@
+{
+  "bytes": 253169692,
+  "changed": {
+    "Display.Driver/nv4_dispi.inf": "72c3f76cb430304fc68fa9eadaa84c144ea1e56cf32c9723d4ffb89a43cb886b",
+    "Forceware.exe": "730513c07148cddab927353c6fd76653575a0b7d7ee1399ccac90ccc0a53da0d",
+    "ListDevices.txt": "4f8c75b7808387b6c54a813c29c2feaf958c740ad9ae5a9f4185e132fd65076b",
+    "README-X64.txt": "bda805d063fa14533c87f6a10eabbdb96a323c5edfc70eb4df21b326d2d2e31c",
+    "SHA256SUMS.txt": "ee97af6af3dd4fb104bfdb44362ddfb7f185e63fa57fcbdb2dc897417c317f9a",
+    "XPSetup.cfg": "00814b0f6beb676b572eb88eb56b6c0bbc0bce717d5c6455e0033ac0ec826797",
+    "XPSetup.exe": "519f873d7b75aad7333e5a85fa1cea648c6c98095b4cf8be51fcc46f3a519b21",
+    "setup.cfg": "6ab9e88f32721eef338d3280ef8185feb5714cda99fdbf4e9f4e8f7621376fc3"
+  },
+  "checkpoint": "8207f1c462f9e20685170c6a9b977f03f65d2a9914cc11b6e5ab8ddb7fcdbb79",
+  "entry": "Forceware.exe",
+  "file": "Forceware 382.69 x64 (12-14-2026).exe",
+  "labels": 29,
+  "nested": 472,
+  "offline": "setup.cfg",
+  "outer": 634,
+  "sha256": "38b50440a9949f8407ec5a03a3bd8b4878cbbd369499a02a4b80cf95909b45b5",
+  "title": "Forceware 382.69 x64 (12-14-2026)",
+  "xp": "XPSetup.cfg"
+}

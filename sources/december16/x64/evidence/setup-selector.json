@@ -1,0 +1,23 @@
+{
+  "cases": {
+    "Child missing": "setup.exe",
+    "Domain controller": "setup.exe",
+    "Other version": "setup.exe",
+    "Server .NET": "setup.exe",
+    "Server WIC": "setup.exe",
+    "Server clean": "setup.exe",
+    "Unknown": "setup.exe",
+    "XP .NET32": "XPSetup.exe",
+    "XP .NET64": "XPSetup.exe",
+    "XP SP1": "setup.exe",
+    "XP WIC WOW64 only": "setup.exe",
+    "XP WIC native only": "setup.exe",
+    "XP WIC no": "setup.exe",
+    "XP WIC yes": "XPSetup.exe",
+    "XP arguments": "XPSetup.exe",
+    "XP clean": "setup.exe",
+    "XP unattended": "setup.exe"
+  },
+  "imports": 19,
+  "sha256": "730513c07148cddab927353c6fd76653575a0b7d7ee1399ccac90ccc0a53da0d"
+}

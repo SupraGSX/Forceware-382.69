@@ -1,0 +1,34 @@
+{
+  "nv4_disp.dll": {
+    "reference": "117268b1c9fa0456b2fe29a3ab566c00cff5b1dbf75444908f410ec3fa803da3",
+    "stock": "817c05d8f9422bcaad124c39d25194aaed817f634d51286e4b4eb9aba8a7b94d"
+  },
+  "nvDispS.dll": {
+    "reference": "a771fb40617acf77374f103db1b9d22f1933c4db19985eb45eb811762f998b7d",
+    "stock": "ab0d93ce19b02976a551b6ea80c53363c59d0eaae70da846043fb79a0a02ff0c"
+  },
+  "nvWsS.dll": {
+    "reference": "5ac6ab92caff6ec7854e1815358a0630edd49ffd31dfff866a68ef2b80278b64",
+    "stock": "ad8c1fd98dce391621a902a4c9785405ac7a09a5771819faedadcfcec57dbe6e"
+  },
+  "nvapi.dll": {
+    "reference": "39e8457527090affc1ac9f169718718d0d354b29c7ee484f4554113bb35d1d3e",
+    "stock": "705e775b2302fa0771f7ac62e89c6eb44f747fc31ed9646d941f597ea3abfbb7"
+  },
+  "nvcpl.dll": {
+    "reference": "8a96728ea419006b2ed63091213e6c0a2694b494a874e70694892635a7e94af9",
+    "stock": "7f7622884813319fdd987c9c74abf2cbe2a7c3d118afbfd880dbab2e441ac4ce"
+  },
+  "nvcuda32.dll": {
+    "reference": "5a7c3da5c5c68295ab4764518a040501be627b4bd27106aad742cbe904113290",
+    "stock": "92f7ce5da72c5d5981c84bdcdd54e6bd528484224ad2c70751902100dfed98b4"
+  },
+  "nvoglnt.dll": {
+    "reference": "1c4b87cf3564bf4745e099b916c593746f29fba4563feb3fab35eed36db9e7c6",
+    "stock": "2cadb8c97201263c0e64cfd0098ddc1f7bd33d8437d27193197468999943c743"
+  },
+  "nvopencl32.dll": {
+    "reference": "d8b8b0c5d4d0a102de547a7fcfdff0d53c2117772779a5d2d2b22443bb1de60f",
+    "stock": "938a7dde9cd1ff4d6308f8ebdb8be1a60c3583b60b9ce2bae841c23fed9010bc"
+  }
+}

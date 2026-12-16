@@ -1,0 +1,937 @@
+{
+  "components": {
+    "NVRSAR.dll": "e3d22d802c36db4b9a442641f521b56ff14699c084bb736dcb0511148adba5a4",
+    "NVRSCS.dll": "abfc81c7b832b9c2a199f912dd04f9d294ef6921394b2d174a59842a93de3849",
+    "NVRSDA.dll": "114219e1884d1c1a108dd6150762c6a4f7bc8f4208808eb62c08a11d79f074fe",
+    "NVRSDE.dll": "105e44afd506e5bd386d8c3f9f935a47cb2334a08869028a1c115db7414c2eab",
+    "NVRSEL.dll": "fd6c0938437740e56d7a719af9446f081b7a8e2a2c85cb611bbb7168366a326a",
+    "NVRSENG.dll": "7200e50920910358d9e5fb363985449a637c1ea0eb7c9dee7c5e0692aaad1a42",
+    "NVRSES.dll": "6daa2c9fa63d527b20bfe8a94abb12fa20325fccede893cf99b2c0265f448645",
+    "NVRSESM.dll": "a2d50c21db3eb0c0b3458d3189332a6ead5d017007d7ac83647b8262140faf24",
+    "NVRSFI.dll": "743c8c7af383f1f00569b0d838cc96392545730a96d31b84582538e968fa5a78",
+    "NVRSFR.dll": "1dd312f8ead354f7f4e7cfa63f912926334cf4b08f7ca65f5f4ee51563bfaefe",
+    "NVRSHE.dll": "4a7849a07c5bfed6daaed1058cdc1a625f6d1709acd613e5471b6e6f5d748600",
+    "NVRSHU.dll": "1e75888bf53fa148b46b0c02e85dd7351f3d6b2299a75bfcded54a5d7b5a65f3",
+    "NVRSIT.dll": "8c22d519fb197f4cd4a49778ab5222866768950d86b297d4a3e9c6df55355cc9",
+    "NVRSJA.dll": "48e8557a34ee6556e97c552a4606854b41e84f8fdf2b5e3ab023f73a29c53ecf",
+    "NVRSKO.dll": "afb39ad0d8245ea0d8253a555dd15b31dcc32ab0621a507b21fd4543e39418ee",
+    "NVRSNL.dll": "62e063369da5260595473d3fbbb3f7a28869d008cddd86d0208f37bd07a96fec",
+    "NVRSNO.dll": "31b87cc39538e4cb7681e736cdd029ec7e8b88827fb93d25f4f9680de3ac40e9",
+    "NVRSPL.dll": "f813a7bb721380b764ce994dc333e7ec15092f664efcdc3bf83b1f036f1f55bc",
+    "NVRSPT.dll": "927bba86b2ac435e5f986fa322a1d48862c67d77f543c6329f8fe3585d245a3b",
+    "NVRSPTB.dll": "1134e4de0b80f5bd95755ae10bff0a9a287726cece5cc969218b3c8999f547ba",
+    "NVRSRU.dll": "860736a3af0b4ca491e51514a63fcde1cf195261c02730398fdd75276ad6b964",
+    "NVRSSK.dll": "f63c8cfa91a37a482f24e9edd87e2ea50abb922094088177235463eec2426888",
+    "NVRSSL.dll": "ad42ec71223b4b897409afb648fdd6f69d0081afc057825a7440c7c6ccc1d717",
+    "NVRSSV.dll": "35d1b745675c683177604ebfc63a2701b04d1743b4c6fd0f76e47ceab7754953",
+    "NVRSTH.dll": "279fb8a473b570183d512249f31c0a3f78d2dad1f757946766091dba35f336cd",
+    "NVRSTR.dll": "b531e3ff8255addc6d739fe13b7f0fecc3b3ab4107d0653331111c401a69d888",
+    "NVRSZHC.dll": "b7caccf44aeb1cac7cc86d253e4700ca1867a29085a3d115efda172bd2f44340",
+    "NVRSZHT.dll": "d55bdba8df43ba9c891ff8def2890fba9b79bfdfd3fa9fa4c2f4c2085aa53de6",
+    "NvStereoUtilityOGL.exe": "0ba3c37c797259d31d0291daa076207415625fb53b4c9afaa5f6dba12a8d13ed",
+    "dbInstaller.exe": "ac41f10deab183f0a05f008ceeb6458f7f5835ea60e6b765ddff42ff55bd4a99",
+    "nvDispS.dll": "88ee95c42a5c9e6028103b6a5d45980b6cfdb7db6f3db80949252fd95b67c9f7",
+    "nvDispSR.dll": "1519d537481f1b91e174e982d81590471d482a500e592fa01bcb2fc1ce84574e",
+    "nvGameS.dll": "a846f5d35a5185f736dc9ff8f9c5fe71970f7def427be9953efe0e7352bceb75",
+    "nvGameSR.dll": "beb9cc798608621f032f46eaa7811fb20cabf93bee5e4d55f4edc8e89bd89681",
+    "nvMccsS.dll": "c38d6e8719a221bd254e05262da2d72c45c283c8da0322f081129b94ed9c9767",
+    "nvMccsSR.dll": "60cfa9d2fe1e8100463f591780a5c7bfc263584429420e49d85ea0d34e0466be",
+    "nvMoblS.dll": "adb78b94c0dbe817ca2190df8705bb5528f887dbfceda995414bcf24747930ff",
+    "nvMoblSR.dll": "861ae06ab23d673347c4b7b64c0291823294444be83682603823348b6244d319",
+    "nvSvS.dll": "ab829d5e15df2ba2c08847cbb19813a6d8ee72670a5300dc7ad0118635a01b8c",
+    "nvSvSR.dll": "333aac820363f318471153f8215b8d0b93cb6e29454062775f08a3cd8c857426",
+    "nvViTvS.dll": "72b229deb5239f88fdf5c2c80b172b150fc0a9f734c3d7d81c9e9c5a1a5a9b5d",
+    "nvViTvSR.dll": "c3d7ad88d99f54484db3e1349badad104c227685f0ebc5f1dcbaf6bd5463abf1",
+    "nvWsS.dll": "df20667f1654b48a697eb7f637fdd2e69c3e6cfa0aa6bc17775ce0e1be052905",
+    "nvWsSR.dll": "b0328f65937c87c934583d53c56fe01a6956ee34f85b73facdc7b6a4d2508a78",
+    "nvcolor.exe": "f1ead97122038e9c9a4731d21040b2759e5c0303d0f9ffb6e28bd7aa53b9e369",
+    "nvcpl.dll": "9b82f2be586cbebd0e7b58331719240ffb3cc9fafb60c3451dd30c05179d2c53",
+    "nvcuvid32.dll": "592eada8acea5dbcddf722a7fc1c9b73eae76e729373f3c36b881bc93145cec7",
+    "nvcuvid64.dll": "6eb1ce3c31842ee40df00bf6314d1e52edf048b4f8f58134b5a8781b159ed542",
+    "nvdispco64.dll": "c8dc150f87c498ddfc0919d1ed77f44efbde971cd268711f3bbe8c218f52b9b1",
+    "nvdispgenco64.dll": "1989ed714ae1eb53c1916a7ce2a6948d8b670e8e1cff195b3a91c8756033aaca",
+    "nvencodeapi.dll": "b7177af137712f400121759900c3305c3cb3fa256a75ee24d8e8684fd4d449eb",
+    "nvencodeapi64.dll": "0a0447e08231951298d5acccf27de887393d36bb2b62cc1dc622db3a78b0285c",
+    "nvmccs.dll": "a3152d72b25b650fa8740849c8066d911eb5f6defe8a31813300286f7c7af87a",
+    "nvmccsrs.dll": "052de718314f01a1049b12f817890978c798fae4056187b3e768a43683f83ef7",
+    "nvmctray.dll": "9386fca934eb974c5cd35ff10d1b398eba6a1531e2e42c1bc13a388c7b6f44be",
+    "nvsvc64.exe": "ca9f91dfabc880b51c54bcb4590d3f9f46e1ca602d6101a266d7bdfa065cb392",
+    "nvwddi.dll": "e0b05610d2b0f558cc5d4d3008670e705118102f7322e8ad48ed20b882e41f68",
+    "nvwddi64.dll": "464200f1f7c3b2514a58e684b32a441b3573019c18ddac532ebe027390cac33a",
+    "oemdspif.dll": "a9eb192744173f02988171360a9defba71f3f121150a1d52715f101cd845f9cf"
+  },
+  "compute": {
+    "nvcuda": {
+      "bases": 2,
+      "cases_per_base": 517,
+      "changed": "0x138",
+      "gp108": {
+        "classes": [
+          "0xc1c0",
+          "0xc06f"
+        ],
+        "distribution": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor": 1,
+        "limits": [
+          1,
+          3,
+          1
+        ],
+        "product": 3,
+        "status": "0x0",
+        "version": [
+          6,
+          1
+        ]
+      },
+      "sha256": [
+        "aebbe230333f91354c5f48b018824597cc7f7e022954896bbfdf1f7f45ee8f59",
+        "c42bad00083f9431575313545ecdd5458ed737f00065bda28209b151d8228b7a"
+      ]
+    },
+    "nvopencl": {
+      "bases": 2,
+      "cases_per_base": 517,
+      "changed": "0x138",
+      "gp108": {
+        "classes": [
+          "0xc1c0",
+          "0xc06f"
+        ],
+        "distribution": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "factor": 1,
+        "limits": [
+          1,
+          3,
+          1
+        ],
+        "product": 3,
+        "status": "0x0",
+        "version": [
+          6,
+          1
+        ]
+      },
+      "sha256": [
+        "afb85d20c60eeddc7aea8c80436cbf0ef9b02020bb968ecc6df981f10faa4214",
+        "b44db051000b0e4c7a17342ead8fedf2900fc306a965dd25498539cfb699df13"
+      ]
+    }
+  },
+  "core_files": {
+    "nv4_disp.dll": "24fa48e85c0560ba7449afcb9ffc7e21ea94b443176a2210271992ca8f518797",
+    "nv4_mini.sys": "3dd492988a7a6ed310511cb8c7500788911f24fc4a453dd796c11987450f3c73",
+    "nvapi.dll": "1c726a1fda0f154efd794a13c4d86fe451efa35130eda7c922b037a67188c714",
+    "nvapi64.dll": "a2f6f75c4d8d3c50b50553c0e5bbba01ff1ed2bc25c7a68feddbf080099f25ce",
+    "nvcuda32.dll": "aebbe230333f91354c5f48b018824597cc7f7e022954896bbfdf1f7f45ee8f59",
+    "nvcuda64.dll": "c42bad00083f9431575313545ecdd5458ed737f00065bda28209b151d8228b7a",
+    "nvogl32.dll": "420506a383260e1e302f425fe3b8ab31f228618846a9791db37e5f7431f2c534",
+    "nvoglnt.dll": "6dd8aebc741d47b3c18e8d9571b8726de5945c12bc5eea5881ceac493ddbfb9b",
+    "nvopencl32.dll": "afb85d20c60eeddc7aea8c80436cbf0ef9b02020bb968ecc6df981f10faa4214",
+    "nvopencl64.dll": "b44db051000b0e4c7a17342ead8fedf2900fc306a965dd25498539cfb699df13"
+  },
+  "files": {
+    "dbinstaller.exe": "ac41f10deab183f0a05f008ceeb6458f7f5835ea60e6b765ddff42ff55bd4a99",
+    "nv4_disp.dll": "24fa48e85c0560ba7449afcb9ffc7e21ea94b443176a2210271992ca8f518797",
+    "nv4_mini.sys": "3dd492988a7a6ed310511cb8c7500788911f24fc4a453dd796c11987450f3c73",
+    "nvapi.dll": "1c726a1fda0f154efd794a13c4d86fe451efa35130eda7c922b037a67188c714",
+    "nvapi64.dll": "a2f6f75c4d8d3c50b50553c0e5bbba01ff1ed2bc25c7a68feddbf080099f25ce",
+    "nvcplsetupint.exe": "c8f8d9cb6b7faebdac9d08dfd122d5e944ce8c05100079e5790a33df42f90ccb",
+    "nvcuda32.dll": "aebbe230333f91354c5f48b018824597cc7f7e022954896bbfdf1f7f45ee8f59",
+    "nvcuda64.dll": "c42bad00083f9431575313545ecdd5458ed737f00065bda28209b151d8228b7a",
+    "nvcuvid32.dll": "592eada8acea5dbcddf722a7fc1c9b73eae76e729373f3c36b881bc93145cec7",
+    "nvcuvid64.dll": "6eb1ce3c31842ee40df00bf6314d1e52edf048b4f8f58134b5a8781b159ed542",
+    "nvdispco64.dll": "c8dc150f87c498ddfc0919d1ed77f44efbde971cd268711f3bbe8c218f52b9b1",
+    "nvdispgenco64.dll": "1989ed714ae1eb53c1916a7ce2a6948d8b670e8e1cff195b3a91c8756033aaca",
+    "nvencodeapi.dll": "b7177af137712f400121759900c3305c3cb3fa256a75ee24d8e8684fd4d449eb",
+    "nvencodeapi64.dll": "0a0447e08231951298d5acccf27de887393d36bb2b62cc1dc622db3a78b0285c",
+    "nvogl32.dll": "420506a383260e1e302f425fe3b8ab31f228618846a9791db37e5f7431f2c534",
+    "nvoglnt.dll": "6dd8aebc741d47b3c18e8d9571b8726de5945c12bc5eea5881ceac493ddbfb9b",
+    "nvopencl32.dll": "afb85d20c60eeddc7aea8c80436cbf0ef9b02020bb968ecc6df981f10faa4214",
+    "nvopencl64.dll": "b44db051000b0e4c7a17342ead8fedf2900fc306a965dd25498539cfb699df13"
+  },
+  "installer": "8207f1c462f9e20685170c6a9b977f03f65d2a9914cc11b6e5ab8ddb7fcdbb79",
+  "method": "Unicorn on the persisted PE files, selected external calls simulated. No GPU or OS execution.",
+  "panel": {
+    "modules_inspected": 59,
+    "runs": [
+      {
+        "inline": 112,
+        "nvDispS.dll": {
+          "com_strings": 36,
+          "factory": 12,
+          "rebase": false,
+          "selection": 432,
+          "visibility": 432
+        },
+        "nvWsS.dll": {
+          "eligibility": 30,
+          "rebase": false
+        },
+        "nvcpl.dll": {
+          "connectors": 3026,
+          "rebase": false
+        }
+      },
+      {
+        "inline": 112,
+        "nvDispS.dll": {
+          "com_strings": 36,
+          "factory": 12,
+          "rebase": true,
+          "selection": 432,
+          "visibility": 432
+        },
+        "nvWsS.dll": {
+          "eligibility": 30,
+          "rebase": true
+        },
+        "nvcpl.dll": {
+          "connectors": 3026,
+          "rebase": true
+        }
+      }
+    ]
+  },
+  "runs": [
+    {
+      "api": {
+        "display_cases": 254,
+        "policy": {
+          "architecture": 336,
+          "topology": 108,
+          "verified_interfaces": 21,
+          "voltage_reporting": 470
+        },
+        "system_cases": 4
+      },
+      "display": {
+        "displayport": {
+          "alternate_modes": 1516,
+          "explicit_failed_selection": 1,
+          "marked_queries": 24,
+          "primary_modes": 1513,
+          "rate_gate": 33,
+          "setedid": 96,
+          "wake": 256
+        },
+        "eld": {
+          "eld_edges": 384,
+          "eld_requests": 217
+        },
+        "hdmi": {
+          "guard": 240,
+          "multiple_outputs": 31,
+          "paired": 480
+        },
+        "masks": 8192,
+        "producer": {
+          "0x9270": "0x1000000",
+          "0x9470": "0x400000",
+          "0x9570": "0x200000",
+          "0x9570,0x9870": "0x80000",
+          "0x9770": "0x100000",
+          "0x9870": "0x80000"
+        },
+        "profile": {
+          "pool_denial": 1,
+          "profile_equivalence": 360
+        },
+        "shader": {
+          "empty_result": 0,
+          "reproduced_null": true,
+          "stock_cases": 9
+        }
+      },
+      "mini": {
+        "audio": {
+          "audio_projections": 388,
+          "descriptions": 26,
+          "native_summaries": 218,
+          "presence": 26
+        },
+        "base": "0x10000",
+        "board": "NVIDIA GeForce GTX 1080 Ti",
+        "board391": 422,
+        "boot391": {
+          "boot": 576,
+          "init": 2320
+        },
+        "buffer391": 672,
+        "chip391": {
+          "channels": 2052,
+          "copy_engine": 36,
+          "sdm": 1920
+        },
+        "class_pairs": [
+          68,
+          68,
+          67
+        ],
+        "clock391": 567,
+        "clockcmd391": 4047,
+        "counter_read": {
+          "cases": 648,
+          "firmware_statuses": 256
+        },
+        "counters391": {
+          "completion": 1855,
+          "inputs": 441,
+          "sizes": 54
+        },
+        "cta": {
+          "added_rows": 1152,
+          "base_differences": 171,
+          "cases": 768
+        },
+        "curve391": 652,
+        "ddr4": {
+          "barrel": 121,
+          "calibration": 36,
+          "clocks": 81,
+          "decode": 281,
+          "timing": 500
+        },
+        "decoded": 512,
+        "descriptors": {
+          "cases": 1008,
+          "translated": 9
+        },
+        "displayport": {
+          "aux": 288,
+          "default_orders": 20,
+          "depths": 256,
+          "full_training_gate": 33,
+          "positive_and_negative_training": 672
+        },
+        "dpu": {
+          "alloc": 24,
+          "head": 120,
+          "initial_queue": 24,
+          "irq": 72,
+          "queues": 124,
+          "route": 36,
+          "stateview": 224
+        },
+        "edid": {
+          "added": 61,
+          "edids": 126,
+          "entry": "0x9bd6e0",
+          "extension_cases": 252,
+          "mismatches": 0,
+          "output_digest": "fc4be4b9975975c002be9ac5cf06b38863943005827d37f59c7bc2f1312f2648"
+        },
+        "edid_length": {
+          "cases": 252,
+          "copies": 720,
+          "records": 126,
+          "two_extensions_copied_and_reported": 256
+        },
+        "effective391": {
+          "bounds": 112,
+          "delay": 8,
+          "public": 120
+        },
+        "errata391": {
+          "boost": 1488,
+          "hardware": 144,
+          "info": 810,
+          "tables": 1488
+        },
+        "fan391": 460,
+        "fan_native": 10,
+        "gating391": {
+          "groups": 20,
+          "queries": 880
+        },
+        "guarded_constructors": 78,
+        "hdmi": {
+          "adapter_cases": 336,
+          "allocation_cases": 4,
+          "applied_cases": 12198,
+          "bridge_cases": 710,
+          "scdc_cases": 96
+        },
+        "identities": 384,
+        "late": {
+          "GP107": {
+            "capability": true,
+            "empty": 9,
+            "firmware_slots": 73,
+            "gfxp": true,
+            "gr_optional": 12,
+            "guarded": 134,
+            "selector_cases": 258
+          },
+          "GP108": {
+            "capability": true,
+            "empty": 9,
+            "firmware_slots": 73,
+            "gfxp": true,
+            "gr_optional": 12,
+            "guarded": 107,
+            "selector_cases": 258
+          }
+        },
+        "lifecycle": {
+          "parameter": 3,
+          "query": 260,
+          "reset": 16
+        },
+        "links": {
+          "classifiers": 288,
+          "depth": {
+            "cases": 5194,
+            "no_fit": 3564,
+            "reduced_to_8bpc": 399
+          },
+          "preferences": {
+            "cases": {
+              "DP_cases": 768,
+              "HDMI_cases": 1152,
+              "cap_comparisons": 310,
+              "changed": 288,
+              "unchanged": 1632
+            },
+            "examples": {
+              "DP-1440p60": {
+                "preferred_khz": 241500,
+                "stock_khz": 148500
+              },
+              "DP-4K60": {
+                "preferred_khz": 594000,
+                "stock_khz": 148500
+              },
+              "DP-wide100": {
+                "preferred_khz": 543500,
+                "stock_khz": 148800
+              },
+              "DP-wide60": {
+                "preferred_khz": 319750,
+                "stock_khz": 148500
+              },
+              "HDMI-1440p60": {
+                "preferred_khz": 241500,
+                "stock_khz": 148500
+              },
+              "HDMI-4K60": {
+                "preferred_khz": 594000,
+                "stock_khz": 148500
+              },
+              "HDMI-wide100": {
+                "preferred_khz": 543500,
+                "stock_khz": 148800
+              },
+              "HDMI-wide60": {
+                "preferred_khz": 319750,
+                "stock_khz": 148500
+              }
+            },
+            "executed_frames": {
+              "0x2e1c2": 16,
+              "0x994f27": 16
+            }
+          },
+          "training": {
+            "best_pair": 3072,
+            "invalid_caps": 40,
+            "query_pair": 6144
+          }
+        },
+        "name_cases": 653,
+        "perf391": {
+          "small": 1512,
+          "table": 234
+        },
+        "pg391": {
+          "controllers": 864,
+          "engine": 12,
+          "features": 1470,
+          "profile": 378,
+          "psi_command": 384,
+          "psi_startup": 1728,
+          "state_update": 1008,
+          "table_guard": 16
+        },
+        "plan391": 875,
+        "pmgr": {
+          "bytes_per_table": 3680,
+          "callback_failures": 32,
+          "clock_masks": 546,
+          "excluded": 10,
+          "flag_pairs": 1536,
+          "invalid_objects": 30,
+          "serialized": 1920,
+          "unsupported_types": 4
+        },
+        "pmgr391": 668,
+        "pmu_wait": {
+          "event": 96,
+          "wait": 216
+        },
+        "powertables391": 342,
+        "providers": {
+          "GP102": {
+            "descriptors": 71,
+            "empty": 9,
+            "redirected": true
+          },
+          "GP104": {
+            "descriptors": 71,
+            "empty": 9,
+            "redirected": true
+          },
+          "GP106": {
+            "descriptors": 71,
+            "empty": 9,
+            "redirected": true
+          }
+        },
+        "registration": 29,
+        "rm_release": "382.69",
+        "rom391": 522,
+        "rpc": {
+          "acr": 520,
+          "alloc_case": 921,
+          "queue_case": 868
+        },
+        "startup": {
+          "cases": 480
+        },
+        "surface": {
+          "leases": 9,
+          "lifetimes": 264
+        },
+        "vfe391": 168,
+        "voltage391": {
+          "groups": 12,
+          "requests": 2214
+        },
+        "vpr": {
+          "cases": 448,
+          "mismatches": 0,
+          "translated_success": 35,
+          "unchanged_errors": 384,
+          "unchanged_success": 29
+        },
+        "vpr_writes": {
+          "offset": 3072,
+          "signature_bytes": 16,
+          "template_unchanged": true,
+          "writes": 4
+        },
+        "worker": {
+          "error_and_normal": 8,
+          "selection": 512,
+          "states": 32
+        },
+        "wpr_all": {
+          "cases": 2688,
+          "pmu_relative": 183,
+          "positive": {
+            "0x103f05c": 2,
+            "0xcf65c0": 15,
+            "0xe34550": 15,
+            "0xe6add0": 15,
+            "0xe6b7c0": 15,
+            "0xf693bc": 2,
+            "0xfe637c": 2
+          },
+          "translated": 575
+        }
+      },
+      "ogl": {
+        "native": {
+          "extra_per_site": 9,
+          "sets_per_site": 4096,
+          "sites": 2
+        },
+        "wow": {
+          "extra_per_site": 9,
+          "sets_per_site": 4096,
+          "sites": 2
+        }
+      },
+      "rebased": false
+    },
+    {
+      "api": {
+        "display_cases": 254,
+        "policy": {
+          "architecture": 336,
+          "topology": 108,
+          "verified_interfaces": 21,
+          "voltage_reporting": 470
+        },
+        "system_cases": 4
+      },
+      "display": {
+        "displayport": {
+          "alternate_modes": 1516,
+          "explicit_failed_selection": 1,
+          "marked_queries": 24,
+          "primary_modes": 1513,
+          "rate_gate": 33,
+          "setedid": 96,
+          "wake": 256
+        },
+        "eld": {
+          "eld_edges": 384,
+          "eld_requests": 217
+        },
+        "hdmi": {
+          "guard": 240,
+          "multiple_outputs": 31,
+          "paired": 480
+        },
+        "masks": 8192,
+        "producer": {
+          "0x9270": "0x1000000",
+          "0x9470": "0x400000",
+          "0x9570": "0x200000",
+          "0x9570,0x9870": "0x80000",
+          "0x9770": "0x100000",
+          "0x9870": "0x80000"
+        },
+        "profile": {
+          "pool_denial": 1,
+          "profile_equivalence": 360
+        },
+        "shader": {
+          "empty_result": 0,
+          "reproduced_null": true,
+          "stock_cases": 9
+        }
+      },
+      "mini": {
+        "audio": {
+          "audio_projections": 388,
+          "descriptions": 26,
+          "native_summaries": 218,
+          "presence": 26
+        },
+        "base": "0x180000000",
+        "board": "NVIDIA GeForce GTX 1080 Ti",
+        "board391": 422,
+        "boot391": {
+          "boot": 576,
+          "init": 2320
+        },
+        "buffer391": 672,
+        "chip391": {
+          "channels": 2052,
+          "copy_engine": 36,
+          "sdm": 1920
+        },
+        "class_pairs": [
+          68,
+          68,
+          67
+        ],
+        "clock391": 567,
+        "clockcmd391": 4047,
+        "counter_read": {
+          "cases": 648,
+          "firmware_statuses": 256
+        },
+        "counters391": {
+          "completion": 1855,
+          "inputs": 441,
+          "sizes": 54
+        },
+        "cta": {
+          "added_rows": 1152,
+          "base_differences": 171,
+          "cases": 768
+        },
+        "curve391": 652,
+        "ddr4": {
+          "barrel": 121,
+          "calibration": 36,
+          "clocks": 81,
+          "decode": 281,
+          "timing": 500
+        },
+        "decoded": 512,
+        "descriptors": {
+          "cases": 1008,
+          "translated": 9
+        },
+        "displayport": {
+          "aux": 288,
+          "default_orders": 20,
+          "depths": 256,
+          "full_training_gate": 33,
+          "positive_and_negative_training": 672
+        },
+        "dpu": {
+          "alloc": 24,
+          "head": 120,
+          "initial_queue": 24,
+          "irq": 72,
+          "queues": 124,
+          "route": 36,
+          "stateview": 224
+        },
+        "edid": {
+          "added": 61,
+          "edids": 126,
+          "entry": "0x9bd6e0",
+          "extension_cases": 252,
+          "mismatches": 0,
+          "output_digest": "fc4be4b9975975c002be9ac5cf06b38863943005827d37f59c7bc2f1312f2648"
+        },
+        "edid_length": {
+          "cases": 252,
+          "copies": 720,
+          "records": 126,
+          "two_extensions_copied_and_reported": 256
+        },
+        "effective391": {
+          "bounds": 112,
+          "delay": 8,
+          "public": 120
+        },
+        "errata391": {
+          "boost": 1488,
+          "hardware": 144,
+          "info": 810,
+          "tables": 1488
+        },
+        "fan391": 460,
+        "fan_native": 10,
+        "gating391": {
+          "groups": 20,
+          "queries": 880
+        },
+        "guarded_constructors": 78,
+        "hdmi": {
+          "adapter_cases": 336,
+          "allocation_cases": 4,
+          "applied_cases": 12198,
+          "bridge_cases": 710,
+          "scdc_cases": 96
+        },
+        "identities": 384,
+        "late": {
+          "GP107": {
+            "capability": true,
+            "empty": 9,
+            "firmware_slots": 73,
+            "gfxp": true,
+            "gr_optional": 12,
+            "guarded": 134,
+            "selector_cases": 258
+          },
+          "GP108": {
+            "capability": true,
+            "empty": 9,
+            "firmware_slots": 73,
+            "gfxp": true,
+            "gr_optional": 12,
+            "guarded": 107,
+            "selector_cases": 258
+          }
+        },
+        "lifecycle": {
+          "parameter": 3,
+          "query": 260,
+          "reset": 16
+        },
+        "links": {
+          "classifiers": 288,
+          "depth": {
+            "cases": 5194,
+            "no_fit": 3564,
+            "reduced_to_8bpc": 399
+          },
+          "preferences": {
+            "cases": {
+              "DP_cases": 768,
+              "HDMI_cases": 1152,
+              "cap_comparisons": 310,
+              "changed": 288,
+              "unchanged": 1632
+            },
+            "examples": {
+              "DP-1440p60": {
+                "preferred_khz": 241500,
+                "stock_khz": 148500
+              },
+              "DP-4K60": {
+                "preferred_khz": 594000,
+                "stock_khz": 148500
+              },
+              "DP-wide100": {
+                "preferred_khz": 543500,
+                "stock_khz": 148800
+              },
+              "DP-wide60": {
+                "preferred_khz": 319750,
+                "stock_khz": 148500
+              },
+              "HDMI-1440p60": {
+                "preferred_khz": 241500,
+                "stock_khz": 148500
+              },
+              "HDMI-4K60": {
+                "preferred_khz": 594000,
+                "stock_khz": 148500
+              },
+              "HDMI-wide100": {
+                "preferred_khz": 543500,
+                "stock_khz": 148800
+              },
+              "HDMI-wide60": {
+                "preferred_khz": 319750,
+                "stock_khz": 148500
+              }
+            },
+            "executed_frames": {
+              "0x2e1c2": 16,
+              "0x994f27": 16
+            }
+          },
+          "training": {
+            "best_pair": 3072,
+            "invalid_caps": 40,
+            "query_pair": 6144
+          }
+        },
+        "name_cases": 653,
+        "perf391": {
+          "small": 1512,
+          "table": 234
+        },
+        "pg391": {
+          "controllers": 864,
+          "engine": 12,
+          "features": 1470,
+          "profile": 378,
+          "psi_command": 384,
+          "psi_startup": 1728,
+          "state_update": 1008,
+          "table_guard": 16
+        },
+        "plan391": 875,
+        "pmgr": {
+          "bytes_per_table": 3680,
+          "callback_failures": 32,
+          "clock_masks": 546,
+          "excluded": 10,
+          "flag_pairs": 1536,
+          "invalid_objects": 30,
+          "serialized": 1920,
+          "unsupported_types": 4
+        },
+        "pmgr391": 668,
+        "pmu_wait": {
+          "event": 96,
+          "wait": 216
+        },
+        "powertables391": 342,
+        "providers": {
+          "GP102": {
+            "descriptors": 71,
+            "empty": 9,
+            "redirected": true
+          },
+          "GP104": {
+            "descriptors": 71,
+            "empty": 9,
+            "redirected": true
+          },
+          "GP106": {
+            "descriptors": 71,
+            "empty": 9,
+            "redirected": true
+          }
+        },
+        "registration": 29,
+        "rm_release": "382.69",
+        "rom391": 522,
+        "rpc": {
+          "acr": 520,
+          "alloc_case": 921,
+          "queue_case": 868
+        },
+        "startup": {
+          "cases": 480
+        },
+        "surface": {
+          "leases": 9,
+          "lifetimes": 264
+        },
+        "vfe391": 168,
+        "voltage391": {
+          "groups": 12,
+          "requests": 2214
+        },
+        "vpr": {
+          "cases": 448,
+          "mismatches": 0,
+          "translated_success": 35,
+          "unchanged_errors": 384,
+          "unchanged_success": 29
+        },
+        "vpr_writes": {
+          "offset": 3072,
+          "signature_bytes": 16,
+          "template_unchanged": true,
+          "writes": 4
+        },
+        "worker": {
+          "error_and_normal": 8,
+          "selection": 512,
+          "states": 32
+        },
+        "wpr_all": {
+          "cases": 2688,
+          "pmu_relative": 183,
+          "positive": {
+            "0x103f05c": 2,
+            "0xcf65c0": 15,
+            "0xe34550": 15,
+            "0xe6add0": 15,
+            "0xe6b7c0": 15,
+            "0xf693bc": 2,
+            "0xfe637c": 2
+          },
+          "translated": 575
+        }
+      },
+      "ogl": {
+        "native": {
+          "extra_per_site": 9,
+          "sets_per_site": 4096,
+          "sites": 2
+        },
+        "wow": {
+          "extra_per_site": 9,
+          "sets_per_site": 4096,
+          "sites": 2
+        }
+      },
+      "rebased": true
+    }
+  ],
+  "scope": "desktop"
+}

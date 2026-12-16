@@ -1,0 +1,30 @@
+{
+  "installed": {
+    "nv4_disp.dll": {
+      "loaded_page_rounded_size": 3440640,
+      "release_member": "nv4_disp.dll",
+      "sha256": "117268b1c9fa0456b2fe29a3ab566c00cff5b1dbf75444908f410ec3fa803da3"
+    },
+    "nv4_mini.sys": {
+      "loaded_page_rounded_size": 17199104,
+      "release_member": "nv4_mini.sys",
+      "sha256": "375884957ab5b4e72ae56b9feb1bc1865c30cf2ab1df80b2407cc0ded5ffc4f5"
+    },
+    "nvapi.dll": {
+      "release_member": "nvapi.dll",
+      "sha256": "39e8457527090affc1ac9f169718718d0d354b29c7ee484f4554113bb35d1d3e"
+    },
+    "nvcuda.dll": {
+      "release_member": "nvcuda32.dll",
+      "sha256": "5a7c3da5c5c68295ab4764518a040501be627b4bd27106aad742cbe904113290"
+    },
+    "nvoglnt.dll": {
+      "release_member": "nvoglnt.dll",
+      "sha256": "1c4b87cf3564bf4745e099b916c593746f29fba4563feb3fab35eed36db9e7c6"
+    },
+    "nvopencl.dll": {
+      "release_member": "nvopencl32.dll",
+      "sha256": "d8b8b0c5d4d0a102de547a7fcfdff0d53c2117772779a5d2d2b22443bb1de60f"
+    }
+  }
+}
